@@ -1,0 +1,53 @@
+{
+  "n_total": 164,
+  "n_vis_verified": 141,
+  "models": {
+    "nvidia/nemotron-3.5-bolt-e4b": {
+      "n_vis": 141,
+      "n_pass_vis": 118,
+      "n_fail_vis": 23,
+      "n_na": 23,
+      "failed_vis_task_ids": [
+        "HumanEval/100",
+        "HumanEval/106",
+        "HumanEval/108",
+        "HumanEval/113",
+        "HumanEval/121",
+        "HumanEval/124",
+        "HumanEval/126",
+        "HumanEval/127",
+        "HumanEval/130",
+        "HumanEval/132",
+        "HumanEval/134",
+        "HumanEval/137",
+        "HumanEval/145",
+        "HumanEval/147",
+        "HumanEval/153",
+        "HumanEval/163",
+        "HumanEval/40",
+        "HumanEval/43",
+        "HumanEval/54",
+        "HumanEval/77",
+        "HumanEval/86",
+        "HumanEval/87",
+        "HumanEval/93"
+      ]
+    },
+    "poolside/laguna-xs-2.1": {
+      "n_vis": 141,
+      "n_pass_vis": 133,
+      "n_fail_vis": 8,
+      "n_na": 23,
+      "failed_vis_task_ids": [
+        "HumanEval/127",
+        "HumanEval/130",
+        "HumanEval/132",
+        "HumanEval/145",
+        "HumanEval/156",
+        "HumanEval/163",
+        "HumanEval/54",
+        "HumanEval/93"
+      ]
+    }
+  }
+}

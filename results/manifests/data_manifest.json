@@ -1,0 +1,16 @@
+{
+  "humaneval": {
+    "url": "https://raw.githubusercontent.com/openai/human-eval/master/data/HumanEval.jsonl.gz",
+    "path": "data\\HumanEval.jsonl.gz",
+    "sha256": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef",
+    "num_tasks": 164
+  },
+  "humaneval_plus": {
+    "url": "https://github.com/evalplus/humanevalplus_release/releases/download/v0.1.10/HumanEvalPlus.jsonl.gz",
+    "path": "data\\HumanEvalPlus.jsonl.gz",
+    "sha256": "272720b90ac375502c8ed23cd791c2a93dfb22a911641a494da74a426c09f101",
+    "num_tasks": 164
+  },
+  "alignment_ok": true,
+  "entry_point_mismatches": []
+}

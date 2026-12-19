@@ -1,0 +1,25 @@
+{
+  "run_id": "main_v1",
+  "timestamp_utc": "2026-12-18T08:14:25.948091+00:00",
+  "api_base_url": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "models": [
+    "nvidia/nemotron-3.5-bolt-e4b",
+    "poolside/laguna-xs-2.1"
+  ],
+  "methods": [
+    "M0",
+    "M2",
+    "M3",
+    "M1"
+  ],
+  "limit": null,
+  "max_rounds": 2,
+  "temperature": 0.0,
+  "seed_requested": 42,
+  "max_tokens_code": 512,
+  "max_tokens_reflect": 256,
+  "prompt_version": "v1",
+  "visible_manifest_source": "verified",
+  "runner": "none",
+  "seed_supported_by_model": {}
+}

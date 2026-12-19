@@ -1,0 +1,31 @@
+{
+  "image": "code-agent-sandbox:v1",
+  "all_passed": true,
+  "checks": {
+    "1_non_root_uid": {
+      "passed": true,
+      "stdout": "1000",
+      "stderr": ""
+    },
+    "2_network_disabled": {
+      "passed": true,
+      "stdout": "NETWORK_BLOCKED: OSError",
+      "stderr": ""
+    },
+    "3_readonly_rootfs": {
+      "passed": true,
+      "stdout": "OSError ok",
+      "stderr": ""
+    },
+    "4_host_drives_invisible": {
+      "passed": true,
+      "stdout": "HAS_MNTC: False",
+      "stderr": ""
+    },
+    "5_timeout_cleanup": {
+      "passed": true,
+      "elapsed_s": 3.25,
+      "remaining": ""
+    }
+  }
+}

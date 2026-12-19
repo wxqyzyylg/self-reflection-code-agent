@@ -1,0 +1,3852 @@
+{
+  "total_tasks": 164,
+  "n_vis": 142,
+  "coverage_ratio": 0.8659,
+  "total_examples": 401,
+  "format_counts": {
+    "doctest": 162,
+    "inline_arrow": 14,
+    "inline_eq": 62,
+    "inline_fat_arrow": 38,
+    "input_output_pair": 9,
+    "inline_unicode_arrow": 37,
+    "inline_double_arrow": 29,
+    "comment_returns": 2,
+    "prose_returns": 20,
+    "inline_single_eq": 14,
+    "doctest_eq": 14
+  },
+  "skip_reasons": {
+    "missing_expected_line": 1,
+    "not_entry_point_call": 2,
+    "non_literal_call_arg": 10,
+    "call_syntax_error": 1,
+    "expected_not_literal": 7,
+    "not_a_call": 1,
+    "expected_syntax_error": 1
+  },
+  "no_visible_task_ids": [
+    "HumanEval/32",
+    "HumanEval/38",
+    "HumanEval/41",
+    "HumanEval/50",
+    "HumanEval/76",
+    "HumanEval/78",
+    "HumanEval/80",
+    "HumanEval/81",
+    "HumanEval/83",
+    "HumanEval/84",
+    "HumanEval/94",
+    "HumanEval/105",
+    "HumanEval/112",
+    "HumanEval/115",
+    "HumanEval/120",
+    "HumanEval/122",
+    "HumanEval/129",
+    "HumanEval/133",
+    "HumanEval/141",
+    "HumanEval/142",
+    "HumanEval/149",
+    "HumanEval/160"
+  ],
+  "tasks": {
+    "HumanEval/0": {
+      "task_id": "HumanEval/0",
+      "entry_point": "has_close_elements",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "has_close_elements([1.0, 2.0, 3.0], 0.5)",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> has_close_elements([1.0, 2.0, 3.0], 0.5)\nFalse"
+        },
+        {
+          "call": "has_close_elements([1.0, 2.8, 3.0, 4.0, 5.0, 2.0], 0.3)",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> has_close_elements([1.0, 2.8, 3.0, 4.0, 5.0, 2.0], 0.3)\nTrue"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/1": {
+      "task_id": "HumanEval/1",
+      "entry_point": "separate_paren_groups",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "separate_paren_groups('( ) (( )) (( )( ))')",
+          "expected_repr": "['()', '(())', '(()())']",
+          "source_format": "doctest",
+          "raw_text": ">>> separate_paren_groups('( ) (( )) (( )( ))')\n['()', '(())', '(()())']"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/2": {
+      "task_id": "HumanEval/2",
+      "entry_point": "truncate_number",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "truncate_number(3.5)",
+          "expected_repr": "0.5",
+          "source_format": "doctest",
+          "raw_text": ">>> truncate_number(3.5)\n0.5"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/3": {
+      "task_id": "HumanEval/3",
+      "entry_point": "below_zero",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "below_zero([1, 2, 3])",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> below_zero([1, 2, 3])\nFalse"
+        },
+        {
+          "call": "below_zero([1, 2, -4, 5])",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> below_zero([1, 2, -4, 5])\nTrue"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/4": {
+      "task_id": "HumanEval/4",
+      "entry_point": "mean_absolute_deviation",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "mean_absolute_deviation([1.0, 2.0, 3.0, 4.0])",
+          "expected_repr": "1.0",
+          "source_format": "doctest",
+          "raw_text": ">>> mean_absolute_deviation([1.0, 2.0, 3.0, 4.0])\n1.0"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/5": {
+      "task_id": "HumanEval/5",
+      "entry_point": "intersperse",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "intersperse([], 4)",
+          "expected_repr": "[]",
+          "source_format": "doctest",
+          "raw_text": ">>> intersperse([], 4)\n[]"
+        },
+        {
+          "call": "intersperse([1, 2, 3], 4)",
+          "expected_repr": "[1, 4, 2, 4, 3]",
+          "source_format": "doctest",
+          "raw_text": ">>> intersperse([1, 2, 3], 4)\n[1, 4, 2, 4, 3]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/6": {
+      "task_id": "HumanEval/6",
+      "entry_point": "parse_nested_parens",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "parse_nested_parens('(()()) ((())) () ((())()())')",
+          "expected_repr": "[2, 3, 1, 3]",
+          "source_format": "doctest",
+          "raw_text": ">>> parse_nested_parens('(()()) ((())) () ((())()())')\n[2, 3, 1, 3]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/7": {
+      "task_id": "HumanEval/7",
+      "entry_point": "filter_by_substring",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "filter_by_substring([], 'a')",
+          "expected_repr": "[]",
+          "source_format": "doctest",
+          "raw_text": ">>> filter_by_substring([], 'a')\n[]"
+        },
+        {
+          "call": "filter_by_substring(['abc', 'bacd', 'cde', 'array'], 'a')",
+          "expected_repr": "['abc', 'bacd', 'array']",
+          "source_format": "doctest",
+          "raw_text": ">>> filter_by_substring(['abc', 'bacd', 'cde', 'array'], 'a')\n['abc', 'bacd', 'array']"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/8": {
+      "task_id": "HumanEval/8",
+      "entry_point": "sum_product",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "sum_product([])",
+          "expected_repr": "(0, 1)",
+          "source_format": "doctest",
+          "raw_text": ">>> sum_product([])\n(0, 1)"
+        },
+        {
+          "call": "sum_product([1, 2, 3, 4])",
+          "expected_repr": "(10, 24)",
+          "source_format": "doctest",
+          "raw_text": ">>> sum_product([1, 2, 3, 4])\n(10, 24)"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/9": {
+      "task_id": "HumanEval/9",
+      "entry_point": "rolling_max",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "rolling_max([1, 2, 3, 2, 3, 4, 2])",
+          "expected_repr": "[1, 2, 3, 3, 3, 4, 4]",
+          "source_format": "doctest",
+          "raw_text": ">>> rolling_max([1, 2, 3, 2, 3, 4, 2])\n[1, 2, 3, 3, 3, 4, 4]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/10": {
+      "task_id": "HumanEval/10",
+      "entry_point": "make_palindrome",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "make_palindrome('')",
+          "expected_repr": "''",
+          "source_format": "doctest",
+          "raw_text": ">>> make_palindrome('')\n''"
+        },
+        {
+          "call": "make_palindrome('cat')",
+          "expected_repr": "'catac'",
+          "source_format": "doctest",
+          "raw_text": ">>> make_palindrome('cat')\n'catac'"
+        },
+        {
+          "call": "make_palindrome('cata')",
+          "expected_repr": "'catac'",
+          "source_format": "doctest",
+          "raw_text": ">>> make_palindrome('cata')\n'catac'"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/11": {
+      "task_id": "HumanEval/11",
+      "entry_point": "string_xor",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "string_xor('010', '110')",
+          "expected_repr": "'100'",
+          "source_format": "doctest",
+          "raw_text": ">>> string_xor('010', '110')\n'100'"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/12": {
+      "task_id": "HumanEval/12",
+      "entry_point": "longest",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "longest(['a', 'b', 'c'])",
+          "expected_repr": "'a'",
+          "source_format": "doctest",
+          "raw_text": ">>> longest(['a', 'b', 'c'])\n'a'"
+        },
+        {
+          "call": "longest(['a', 'bb', 'ccc'])",
+          "expected_repr": "'ccc'",
+          "source_format": "doctest",
+          "raw_text": ">>> longest(['a', 'bb', 'ccc'])\n'ccc'"
+        }
+      ],
+      "skipped": [
+        {
+          "raw_text": ">>> longest([])",
+          "reason": "missing_expected_line"
+        }
+      ]
+    },
+    "HumanEval/13": {
+      "task_id": "HumanEval/13",
+      "entry_point": "greatest_common_divisor",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "greatest_common_divisor(3, 5)",
+          "expected_repr": "1",
+          "source_format": "doctest",
+          "raw_text": ">>> greatest_common_divisor(3, 5)\n1"
+        },
+        {
+          "call": "greatest_common_divisor(25, 15)",
+          "expected_repr": "5",
+          "source_format": "doctest",
+          "raw_text": ">>> greatest_common_divisor(25, 15)\n5"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/14": {
+      "task_id": "HumanEval/14",
+      "entry_point": "all_prefixes",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "all_prefixes('abc')",
+          "expected_repr": "['a', 'ab', 'abc']",
+          "source_format": "doctest",
+          "raw_text": ">>> all_prefixes('abc')\n['a', 'ab', 'abc']"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/15": {
+      "task_id": "HumanEval/15",
+      "entry_point": "string_sequence",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "string_sequence(0)",
+          "expected_repr": "'0'",
+          "source_format": "doctest",
+          "raw_text": ">>> string_sequence(0)\n'0'"
+        },
+        {
+          "call": "string_sequence(5)",
+          "expected_repr": "'0 1 2 3 4 5'",
+          "source_format": "doctest",
+          "raw_text": ">>> string_sequence(5)\n'0 1 2 3 4 5'"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/16": {
+      "task_id": "HumanEval/16",
+      "entry_point": "count_distinct_characters",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "count_distinct_characters('xyzXYZ')",
+          "expected_repr": "3",
+          "source_format": "doctest",
+          "raw_text": ">>> count_distinct_characters('xyzXYZ')\n3"
+        },
+        {
+          "call": "count_distinct_characters('Jerry')",
+          "expected_repr": "4",
+          "source_format": "doctest",
+          "raw_text": ">>> count_distinct_characters('Jerry')\n4"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/17": {
+      "task_id": "HumanEval/17",
+      "entry_point": "parse_music",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "parse_music('o o| .| o| o| .| .| .| .| o o')",
+          "expected_repr": "[4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]",
+          "source_format": "doctest",
+          "raw_text": ">>> parse_music('o o| .| o| o| .| .| .| .| o o')\n[4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/18": {
+      "task_id": "HumanEval/18",
+      "entry_point": "how_many_times",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "how_many_times('', 'a')",
+          "expected_repr": "0",
+          "source_format": "doctest",
+          "raw_text": ">>> how_many_times('', 'a')\n0"
+        },
+        {
+          "call": "how_many_times('aaa', 'a')",
+          "expected_repr": "3",
+          "source_format": "doctest",
+          "raw_text": ">>> how_many_times('aaa', 'a')\n3"
+        },
+        {
+          "call": "how_many_times('aaaa', 'aa')",
+          "expected_repr": "3",
+          "source_format": "doctest",
+          "raw_text": ">>> how_many_times('aaaa', 'aa')\n3"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/19": {
+      "task_id": "HumanEval/19",
+      "entry_point": "sort_numbers",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "sort_numbers('three one five')",
+          "expected_repr": "'one three five'",
+          "source_format": "doctest",
+          "raw_text": ">>> sort_numbers('three one five')\n'one three five'"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/20": {
+      "task_id": "HumanEval/20",
+      "entry_point": "find_closest_elements",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "find_closest_elements([1.0, 2.0, 3.0, 4.0, 5.0, 2.2])",
+          "expected_repr": "(2.0, 2.2)",
+          "source_format": "doctest",
+          "raw_text": ">>> find_closest_elements([1.0, 2.0, 3.0, 4.0, 5.0, 2.2])\n(2.0, 2.2)"
+        },
+        {
+          "call": "find_closest_elements([1.0, 2.0, 3.0, 4.0, 5.0, 2.0])",
+          "expected_repr": "(2.0, 2.0)",
+          "source_format": "doctest",
+          "raw_text": ">>> find_closest_elements([1.0, 2.0, 3.0, 4.0, 5.0, 2.0])\n(2.0, 2.0)"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/21": {
+      "task_id": "HumanEval/21",
+      "entry_point": "rescale_to_unit",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "rescale_to_unit([1.0, 2.0, 3.0, 4.0, 5.0])",
+          "expected_repr": "[0.0, 0.25, 0.5, 0.75, 1.0]",
+          "source_format": "doctest",
+          "raw_text": ">>> rescale_to_unit([1.0, 2.0, 3.0, 4.0, 5.0])\n[0.0, 0.25, 0.5, 0.75, 1.0]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/22": {
+      "task_id": "HumanEval/22",
+      "entry_point": "filter_integers",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "filter_integers(['a', 3.14, 5])",
+          "expected_repr": "[5]",
+          "source_format": "doctest",
+          "raw_text": ">>> filter_integers(['a', 3.14, 5])\n[5]"
+        },
+        {
+          "call": "filter_integers([1, 2, 3, 'abc', {}, []])",
+          "expected_repr": "[1, 2, 3]",
+          "source_format": "doctest",
+          "raw_text": ">>> filter_integers([1, 2, 3, 'abc', {}, []])\n[1, 2, 3]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/23": {
+      "task_id": "HumanEval/23",
+      "entry_point": "strlen",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "strlen('')",
+          "expected_repr": "0",
+          "source_format": "doctest",
+          "raw_text": ">>> strlen('')\n0"
+        },
+        {
+          "call": "strlen('abc')",
+          "expected_repr": "3",
+          "source_format": "doctest",
+          "raw_text": ">>> strlen('abc')\n3"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/24": {
+      "task_id": "HumanEval/24",
+      "entry_point": "largest_divisor",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "largest_divisor(15)",
+          "expected_repr": "5",
+          "source_format": "doctest",
+          "raw_text": ">>> largest_divisor(15)\n5"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/25": {
+      "task_id": "HumanEval/25",
+      "entry_point": "factorize",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "factorize(8)",
+          "expected_repr": "[2, 2, 2]",
+          "source_format": "doctest",
+          "raw_text": ">>> factorize(8)\n[2, 2, 2]"
+        },
+        {
+          "call": "factorize(25)",
+          "expected_repr": "[5, 5]",
+          "source_format": "doctest",
+          "raw_text": ">>> factorize(25)\n[5, 5]"
+        },
+        {
+          "call": "factorize(70)",
+          "expected_repr": "[2, 5, 7]",
+          "source_format": "doctest",
+          "raw_text": ">>> factorize(70)\n[2, 5, 7]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/26": {
+      "task_id": "HumanEval/26",
+      "entry_point": "remove_duplicates",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "remove_duplicates([1, 2, 3, 2, 4])",
+          "expected_repr": "[1, 3, 4]",
+          "source_format": "doctest",
+          "raw_text": ">>> remove_duplicates([1, 2, 3, 2, 4])\n[1, 3, 4]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/27": {
+      "task_id": "HumanEval/27",
+      "entry_point": "flip_case",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "flip_case('Hello')",
+          "expected_repr": "'hELLO'",
+          "source_format": "doctest",
+          "raw_text": ">>> flip_case('Hello')\n'hELLO'"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/28": {
+      "task_id": "HumanEval/28",
+      "entry_point": "concatenate",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "concatenate([])",
+          "expected_repr": "''",
+          "source_format": "doctest",
+          "raw_text": ">>> concatenate([])\n''"
+        },
+        {
+          "call": "concatenate(['a', 'b', 'c'])",
+          "expected_repr": "'abc'",
+          "source_format": "doctest",
+          "raw_text": ">>> concatenate(['a', 'b', 'c'])\n'abc'"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/29": {
+      "task_id": "HumanEval/29",
+      "entry_point": "filter_by_prefix",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "filter_by_prefix([], 'a')",
+          "expected_repr": "[]",
+          "source_format": "doctest",
+          "raw_text": ">>> filter_by_prefix([], 'a')\n[]"
+        },
+        {
+          "call": "filter_by_prefix(['abc', 'bcd', 'cde', 'array'], 'a')",
+          "expected_repr": "['abc', 'array']",
+          "source_format": "doctest",
+          "raw_text": ">>> filter_by_prefix(['abc', 'bcd', 'cde', 'array'], 'a')\n['abc', 'array']"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/30": {
+      "task_id": "HumanEval/30",
+      "entry_point": "get_positive",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "get_positive([-1, 2, -4, 5, 6])",
+          "expected_repr": "[2, 5, 6]",
+          "source_format": "doctest",
+          "raw_text": ">>> get_positive([-1, 2, -4, 5, 6])\n[2, 5, 6]"
+        },
+        {
+          "call": "get_positive([5, 3, -5, 2, -3, 3, 9, 0, 123, 1, -10])",
+          "expected_repr": "[5, 3, 2, 3, 9, 123, 1]",
+          "source_format": "doctest",
+          "raw_text": ">>> get_positive([5, 3, -5, 2, -3, 3, 9, 0, 123, 1, -10])\n[5, 3, 2, 3, 9, 123, 1]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/31": {
+      "task_id": "HumanEval/31",
+      "entry_point": "is_prime",
+      "num_examples": 7,
+      "examples": [
+        {
+          "call": "is_prime(6)",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> is_prime(6)\nFalse"
+        },
+        {
+          "call": "is_prime(101)",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> is_prime(101)\nTrue"
+        },
+        {
+          "call": "is_prime(11)",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> is_prime(11)\nTrue"
+        },
+        {
+          "call": "is_prime(13441)",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> is_prime(13441)\nTrue"
+        },
+        {
+          "call": "is_prime(61)",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> is_prime(61)\nTrue"
+        },
+        {
+          "call": "is_prime(4)",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> is_prime(4)\nFalse"
+        },
+        {
+          "call": "is_prime(1)",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> is_prime(1)\nFalse"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/32": {
+      "task_id": "HumanEval/32",
+      "entry_point": "find_zero",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": [
+        {
+          "raw_text": ">>> round(find_zero([1, 2]), 2) # f(x) = 1 + 2x",
+          "reason": "not_entry_point_call"
+        },
+        {
+          "raw_text": ">>> round(find_zero([-6, 11, -6, 1]), 2) # (x - 1) * (x - 2) * (x - 3) = -6 + 11x - 6x^2 + x^3",
+          "reason": "not_entry_point_call"
+        }
+      ]
+    },
+    "HumanEval/33": {
+      "task_id": "HumanEval/33",
+      "entry_point": "sort_third",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "sort_third([1, 2, 3])",
+          "expected_repr": "[1, 2, 3]",
+          "source_format": "doctest",
+          "raw_text": ">>> sort_third([1, 2, 3])\n[1, 2, 3]"
+        },
+        {
+          "call": "sort_third([5, 6, 3, 4, 8, 9, 2])",
+          "expected_repr": "[2, 6, 3, 4, 8, 9, 5]",
+          "source_format": "doctest",
+          "raw_text": ">>> sort_third([5, 6, 3, 4, 8, 9, 2])\n[2, 6, 3, 4, 8, 9, 5]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/34": {
+      "task_id": "HumanEval/34",
+      "entry_point": "unique",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "unique([5, 3, 5, 2, 3, 3, 9, 0, 123])",
+          "expected_repr": "[0, 2, 3, 5, 9, 123]",
+          "source_format": "doctest",
+          "raw_text": ">>> unique([5, 3, 5, 2, 3, 3, 9, 0, 123])\n[0, 2, 3, 5, 9, 123]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/35": {
+      "task_id": "HumanEval/35",
+      "entry_point": "max_element",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "max_element([1, 2, 3])",
+          "expected_repr": "3",
+          "source_format": "doctest",
+          "raw_text": ">>> max_element([1, 2, 3])\n3"
+        },
+        {
+          "call": "max_element([5, 3, -5, 2, -3, 3, 9, 0, 123, 1, -10])",
+          "expected_repr": "123",
+          "source_format": "doctest",
+          "raw_text": ">>> max_element([5, 3, -5, 2, -3, 3, 9, 0, 123, 1, -10])\n123"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/36": {
+      "task_id": "HumanEval/36",
+      "entry_point": "fizz_buzz",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "fizz_buzz(50)",
+          "expected_repr": "0",
+          "source_format": "doctest",
+          "raw_text": ">>> fizz_buzz(50)\n0"
+        },
+        {
+          "call": "fizz_buzz(78)",
+          "expected_repr": "2",
+          "source_format": "doctest",
+          "raw_text": ">>> fizz_buzz(78)\n2"
+        },
+        {
+          "call": "fizz_buzz(79)",
+          "expected_repr": "3",
+          "source_format": "doctest",
+          "raw_text": ">>> fizz_buzz(79)\n3"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/37": {
+      "task_id": "HumanEval/37",
+      "entry_point": "sort_even",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "sort_even([1, 2, 3])",
+          "expected_repr": "[1, 2, 3]",
+          "source_format": "doctest",
+          "raw_text": ">>> sort_even([1, 2, 3])\n[1, 2, 3]"
+        },
+        {
+          "call": "sort_even([5, 6, 3, 4])",
+          "expected_repr": "[3, 6, 5, 4]",
+          "source_format": "doctest",
+          "raw_text": ">>> sort_even([5, 6, 3, 4])\n[3, 6, 5, 4]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/38": {
+      "task_id": "HumanEval/38",
+      "entry_point": "decode_cyclic",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/39": {
+      "task_id": "HumanEval/39",
+      "entry_point": "prime_fib",
+      "num_examples": 5,
+      "examples": [
+        {
+          "call": "prime_fib(1)",
+          "expected_repr": "2",
+          "source_format": "doctest",
+          "raw_text": ">>> prime_fib(1)\n2"
+        },
+        {
+          "call": "prime_fib(2)",
+          "expected_repr": "3",
+          "source_format": "doctest",
+          "raw_text": ">>> prime_fib(2)\n3"
+        },
+        {
+          "call": "prime_fib(3)",
+          "expected_repr": "5",
+          "source_format": "doctest",
+          "raw_text": ">>> prime_fib(3)\n5"
+        },
+        {
+          "call": "prime_fib(4)",
+          "expected_repr": "13",
+          "source_format": "doctest",
+          "raw_text": ">>> prime_fib(4)\n13"
+        },
+        {
+          "call": "prime_fib(5)",
+          "expected_repr": "89",
+          "source_format": "doctest",
+          "raw_text": ">>> prime_fib(5)\n89"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/40": {
+      "task_id": "HumanEval/40",
+      "entry_point": "triples_sum_to_zero",
+      "num_examples": 5,
+      "examples": [
+        {
+          "call": "triples_sum_to_zero([1, 3, 5, 0])",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> triples_sum_to_zero([1, 3, 5, 0])\nFalse"
+        },
+        {
+          "call": "triples_sum_to_zero([1, 3, -2, 1])",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> triples_sum_to_zero([1, 3, -2, 1])\nTrue"
+        },
+        {
+          "call": "triples_sum_to_zero([1, 2, 3, 7])",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> triples_sum_to_zero([1, 2, 3, 7])\nFalse"
+        },
+        {
+          "call": "triples_sum_to_zero([2, 4, -5, 3, 9, 7])",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> triples_sum_to_zero([2, 4, -5, 3, 9, 7])\nTrue"
+        },
+        {
+          "call": "triples_sum_to_zero([1])",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> triples_sum_to_zero([1])\nFalse"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/41": {
+      "task_id": "HumanEval/41",
+      "entry_point": "car_race_collision",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/42": {
+      "task_id": "HumanEval/42",
+      "entry_point": "incr_list",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "incr_list([1, 2, 3])",
+          "expected_repr": "[2, 3, 4]",
+          "source_format": "doctest",
+          "raw_text": ">>> incr_list([1, 2, 3])\n[2, 3, 4]"
+        },
+        {
+          "call": "incr_list([5, 3, 5, 2, 3, 3, 9, 0, 123])",
+          "expected_repr": "[6, 4, 6, 3, 4, 4, 10, 1, 124]",
+          "source_format": "doctest",
+          "raw_text": ">>> incr_list([5, 3, 5, 2, 3, 3, 9, 0, 123])\n[6, 4, 6, 3, 4, 4, 10, 1, 124]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/43": {
+      "task_id": "HumanEval/43",
+      "entry_point": "pairs_sum_to_zero",
+      "num_examples": 5,
+      "examples": [
+        {
+          "call": "pairs_sum_to_zero([1, 3, 5, 0])",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> pairs_sum_to_zero([1, 3, 5, 0])\nFalse"
+        },
+        {
+          "call": "pairs_sum_to_zero([1, 3, -2, 1])",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> pairs_sum_to_zero([1, 3, -2, 1])\nFalse"
+        },
+        {
+          "call": "pairs_sum_to_zero([1, 2, 3, 7])",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> pairs_sum_to_zero([1, 2, 3, 7])\nFalse"
+        },
+        {
+          "call": "pairs_sum_to_zero([2, 4, -5, 3, 5, 7])",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> pairs_sum_to_zero([2, 4, -5, 3, 5, 7])\nTrue"
+        },
+        {
+          "call": "pairs_sum_to_zero([1])",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> pairs_sum_to_zero([1])\nFalse"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/44": {
+      "task_id": "HumanEval/44",
+      "entry_point": "change_base",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "change_base(8, 3)",
+          "expected_repr": "'22'",
+          "source_format": "doctest",
+          "raw_text": ">>> change_base(8, 3)\n'22'"
+        },
+        {
+          "call": "change_base(8, 2)",
+          "expected_repr": "'1000'",
+          "source_format": "doctest",
+          "raw_text": ">>> change_base(8, 2)\n'1000'"
+        },
+        {
+          "call": "change_base(7, 2)",
+          "expected_repr": "'111'",
+          "source_format": "doctest",
+          "raw_text": ">>> change_base(7, 2)\n'111'"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/45": {
+      "task_id": "HumanEval/45",
+      "entry_point": "triangle_area",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "triangle_area(5, 3)",
+          "expected_repr": "7.5",
+          "source_format": "doctest",
+          "raw_text": ">>> triangle_area(5, 3)\n7.5"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/46": {
+      "task_id": "HumanEval/46",
+      "entry_point": "fib4",
+      "num_examples": 7,
+      "examples": [
+        {
+          "call": "fib4(0)",
+          "expected_repr": "0",
+          "source_format": "inline_arrow",
+          "raw_text": "fib4(0) -> 0"
+        },
+        {
+          "call": "fib4(1)",
+          "expected_repr": "0",
+          "source_format": "inline_arrow",
+          "raw_text": "fib4(1) -> 0"
+        },
+        {
+          "call": "fib4(2)",
+          "expected_repr": "2",
+          "source_format": "inline_arrow",
+          "raw_text": "fib4(2) -> 2"
+        },
+        {
+          "call": "fib4(3)",
+          "expected_repr": "0",
+          "source_format": "inline_arrow",
+          "raw_text": "fib4(3) -> 0"
+        },
+        {
+          "call": "fib4(5)",
+          "expected_repr": "4",
+          "source_format": "doctest",
+          "raw_text": ">>> fib4(5)\n4"
+        },
+        {
+          "call": "fib4(6)",
+          "expected_repr": "8",
+          "source_format": "doctest",
+          "raw_text": ">>> fib4(6)\n8"
+        },
+        {
+          "call": "fib4(7)",
+          "expected_repr": "14",
+          "source_format": "doctest",
+          "raw_text": ">>> fib4(7)\n14"
+        }
+      ],
+      "skipped": [
+        {
+          "raw_text": "fib4(n) -> fib4(n-1) + fib4(n-2) + fib4(n-3) + fib4(n-4).",
+          "reason": "non_literal_call_arg"
+        }
+      ]
+    },
+    "HumanEval/47": {
+      "task_id": "HumanEval/47",
+      "entry_point": "median",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "median([3, 1, 2, 4, 5])",
+          "expected_repr": "3",
+          "source_format": "doctest",
+          "raw_text": ">>> median([3, 1, 2, 4, 5])\n3"
+        },
+        {
+          "call": "median([-10, 4, 6, 1000, 10, 20])",
+          "expected_repr": "15.0",
+          "source_format": "doctest",
+          "raw_text": ">>> median([-10, 4, 6, 1000, 10, 20])\n15.0"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/48": {
+      "task_id": "HumanEval/48",
+      "entry_point": "is_palindrome",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "is_palindrome('')",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> is_palindrome('')\nTrue"
+        },
+        {
+          "call": "is_palindrome('aba')",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> is_palindrome('aba')\nTrue"
+        },
+        {
+          "call": "is_palindrome('aaaaa')",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> is_palindrome('aaaaa')\nTrue"
+        },
+        {
+          "call": "is_palindrome('zbcd')",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> is_palindrome('zbcd')\nFalse"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/49": {
+      "task_id": "HumanEval/49",
+      "entry_point": "modp",
+      "num_examples": 5,
+      "examples": [
+        {
+          "call": "modp(3, 5)",
+          "expected_repr": "3",
+          "source_format": "doctest",
+          "raw_text": ">>> modp(3, 5)\n3"
+        },
+        {
+          "call": "modp(1101, 101)",
+          "expected_repr": "2",
+          "source_format": "doctest",
+          "raw_text": ">>> modp(1101, 101)\n2"
+        },
+        {
+          "call": "modp(0, 101)",
+          "expected_repr": "1",
+          "source_format": "doctest",
+          "raw_text": ">>> modp(0, 101)\n1"
+        },
+        {
+          "call": "modp(3, 11)",
+          "expected_repr": "8",
+          "source_format": "doctest",
+          "raw_text": ">>> modp(3, 11)\n8"
+        },
+        {
+          "call": "modp(100, 101)",
+          "expected_repr": "1",
+          "source_format": "doctest",
+          "raw_text": ">>> modp(100, 101)\n1"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/50": {
+      "task_id": "HumanEval/50",
+      "entry_point": "decode_shift",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/51": {
+      "task_id": "HumanEval/51",
+      "entry_point": "remove_vowels",
+      "num_examples": 5,
+      "examples": [
+        {
+          "call": "remove_vowels('')",
+          "expected_repr": "''",
+          "source_format": "doctest",
+          "raw_text": ">>> remove_vowels('')\n    ''"
+        },
+        {
+          "call": "remove_vowels('abcdef')",
+          "expected_repr": "'bcdf'",
+          "source_format": "doctest",
+          "raw_text": ">>> remove_vowels('abcdef')\n    'bcdf'"
+        },
+        {
+          "call": "remove_vowels('aaaaa')",
+          "expected_repr": "''",
+          "source_format": "doctest",
+          "raw_text": ">>> remove_vowels('aaaaa')\n    ''"
+        },
+        {
+          "call": "remove_vowels('aaBAA')",
+          "expected_repr": "'B'",
+          "source_format": "doctest",
+          "raw_text": ">>> remove_vowels('aaBAA')\n    'B'"
+        },
+        {
+          "call": "remove_vowels('zbcd')",
+          "expected_repr": "'zbcd'",
+          "source_format": "doctest",
+          "raw_text": ">>> remove_vowels('zbcd')\n    'zbcd'"
+        }
+      ],
+      "skipped": [
+        {
+          "raw_text": ">>> remove_vowels(\"abcdef",
+          "reason": "call_syntax_error"
+        }
+      ]
+    },
+    "HumanEval/52": {
+      "task_id": "HumanEval/52",
+      "entry_point": "below_threshold",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "below_threshold([1, 2, 4, 10], 100)",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> below_threshold([1, 2, 4, 10], 100)\nTrue"
+        },
+        {
+          "call": "below_threshold([1, 20, 4, 10], 5)",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> below_threshold([1, 20, 4, 10], 5)\nFalse"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/53": {
+      "task_id": "HumanEval/53",
+      "entry_point": "add",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "add(2, 3)",
+          "expected_repr": "5",
+          "source_format": "doctest",
+          "raw_text": ">>> add(2, 3)\n5"
+        },
+        {
+          "call": "add(5, 7)",
+          "expected_repr": "12",
+          "source_format": "doctest",
+          "raw_text": ">>> add(5, 7)\n12"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/54": {
+      "task_id": "HumanEval/54",
+      "entry_point": "same_chars",
+      "num_examples": 6,
+      "examples": [
+        {
+          "call": "same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc')",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc')\nTrue"
+        },
+        {
+          "call": "same_chars('abcd', 'dddddddabc')",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> same_chars('abcd', 'dddddddabc')\nTrue"
+        },
+        {
+          "call": "same_chars('dddddddabc', 'abcd')",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> same_chars('dddddddabc', 'abcd')\nTrue"
+        },
+        {
+          "call": "same_chars('eabcd', 'dddddddabc')",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> same_chars('eabcd', 'dddddddabc')\nFalse"
+        },
+        {
+          "call": "same_chars('abcd', 'dddddddabce')",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> same_chars('abcd', 'dddddddabce')\nFalse"
+        },
+        {
+          "call": "same_chars('eabcdzzzz', 'dddzzzzzzzddddabc')",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> same_chars('eabcdzzzz', 'dddzzzzzzzddddabc')\nFalse"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/55": {
+      "task_id": "HumanEval/55",
+      "entry_point": "fib",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "fib(10)",
+          "expected_repr": "55",
+          "source_format": "doctest",
+          "raw_text": ">>> fib(10)\n55"
+        },
+        {
+          "call": "fib(1)",
+          "expected_repr": "1",
+          "source_format": "doctest",
+          "raw_text": ">>> fib(1)\n1"
+        },
+        {
+          "call": "fib(8)",
+          "expected_repr": "21",
+          "source_format": "doctest",
+          "raw_text": ">>> fib(8)\n21"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/56": {
+      "task_id": "HumanEval/56",
+      "entry_point": "correct_bracketing",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "correct_bracketing(\"<\")",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> correct_bracketing(\"<\")\nFalse"
+        },
+        {
+          "call": "correct_bracketing(\"<>\")",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> correct_bracketing(\"<>\")\nTrue"
+        },
+        {
+          "call": "correct_bracketing(\"<<><>>\")",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> correct_bracketing(\"<<><>>\")\nTrue"
+        },
+        {
+          "call": "correct_bracketing(\"><<>\")",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> correct_bracketing(\"><<>\")\nFalse"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/57": {
+      "task_id": "HumanEval/57",
+      "entry_point": "monotonic",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "monotonic([1, 2, 4, 20])",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> monotonic([1, 2, 4, 20])\nTrue"
+        },
+        {
+          "call": "monotonic([1, 20, 4, 10])",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> monotonic([1, 20, 4, 10])\nFalse"
+        },
+        {
+          "call": "monotonic([4, 1, 0, -10])",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> monotonic([4, 1, 0, -10])\nTrue"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/58": {
+      "task_id": "HumanEval/58",
+      "entry_point": "common",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "common([1, 4, 3, 34, 653, 2, 5], [5, 7, 1, 5, 9, 653, 121])",
+          "expected_repr": "[1, 5, 653]",
+          "source_format": "doctest",
+          "raw_text": ">>> common([1, 4, 3, 34, 653, 2, 5], [5, 7, 1, 5, 9, 653, 121])\n[1, 5, 653]"
+        },
+        {
+          "call": "common([5, 3, 2, 8], [3, 2])",
+          "expected_repr": "[2, 3]",
+          "source_format": "doctest",
+          "raw_text": ">>> common([5, 3, 2, 8], [3, 2])\n[2, 3]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/59": {
+      "task_id": "HumanEval/59",
+      "entry_point": "largest_prime_factor",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "largest_prime_factor(13195)",
+          "expected_repr": "29",
+          "source_format": "doctest",
+          "raw_text": ">>> largest_prime_factor(13195)\n29"
+        },
+        {
+          "call": "largest_prime_factor(2048)",
+          "expected_repr": "2",
+          "source_format": "doctest",
+          "raw_text": ">>> largest_prime_factor(2048)\n2"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/60": {
+      "task_id": "HumanEval/60",
+      "entry_point": "sum_to_n",
+      "num_examples": 5,
+      "examples": [
+        {
+          "call": "sum_to_n(30)",
+          "expected_repr": "465",
+          "source_format": "doctest",
+          "raw_text": ">>> sum_to_n(30)\n465"
+        },
+        {
+          "call": "sum_to_n(100)",
+          "expected_repr": "5050",
+          "source_format": "doctest",
+          "raw_text": ">>> sum_to_n(100)\n5050"
+        },
+        {
+          "call": "sum_to_n(5)",
+          "expected_repr": "15",
+          "source_format": "doctest",
+          "raw_text": ">>> sum_to_n(5)\n15"
+        },
+        {
+          "call": "sum_to_n(10)",
+          "expected_repr": "55",
+          "source_format": "doctest",
+          "raw_text": ">>> sum_to_n(10)\n55"
+        },
+        {
+          "call": "sum_to_n(1)",
+          "expected_repr": "1",
+          "source_format": "doctest",
+          "raw_text": ">>> sum_to_n(1)\n1"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/61": {
+      "task_id": "HumanEval/61",
+      "entry_point": "correct_bracketing",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "correct_bracketing(\"(\")",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> correct_bracketing(\"(\")\nFalse"
+        },
+        {
+          "call": "correct_bracketing(\"()\")",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> correct_bracketing(\"()\")\nTrue"
+        },
+        {
+          "call": "correct_bracketing(\"(()())\")",
+          "expected_repr": "True",
+          "source_format": "doctest",
+          "raw_text": ">>> correct_bracketing(\"(()())\")\nTrue"
+        },
+        {
+          "call": "correct_bracketing(\")(()\")",
+          "expected_repr": "False",
+          "source_format": "doctest",
+          "raw_text": ">>> correct_bracketing(\")(()\")\nFalse"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/62": {
+      "task_id": "HumanEval/62",
+      "entry_point": "derivative",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "derivative([3, 1, 2, 4, 5])",
+          "expected_repr": "[1, 4, 12, 20]",
+          "source_format": "doctest",
+          "raw_text": ">>> derivative([3, 1, 2, 4, 5])\n[1, 4, 12, 20]"
+        },
+        {
+          "call": "derivative([1, 2, 3])",
+          "expected_repr": "[2, 6]",
+          "source_format": "doctest",
+          "raw_text": ">>> derivative([1, 2, 3])\n[2, 6]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/63": {
+      "task_id": "HumanEval/63",
+      "entry_point": "fibfib",
+      "num_examples": 5,
+      "examples": [
+        {
+          "call": "fibfib(0)",
+          "expected_repr": "0",
+          "source_format": "inline_eq",
+          "raw_text": "fibfib(0) == 0"
+        },
+        {
+          "call": "fibfib(1)",
+          "expected_repr": "0",
+          "source_format": "inline_eq",
+          "raw_text": "fibfib(1) == 0"
+        },
+        {
+          "call": "fibfib(2)",
+          "expected_repr": "1",
+          "source_format": "inline_eq",
+          "raw_text": "fibfib(2) == 1"
+        },
+        {
+          "call": "fibfib(5)",
+          "expected_repr": "4",
+          "source_format": "doctest",
+          "raw_text": ">>> fibfib(5)\n4"
+        },
+        {
+          "call": "fibfib(8)",
+          "expected_repr": "24",
+          "source_format": "doctest",
+          "raw_text": ">>> fibfib(8)\n24"
+        }
+      ],
+      "skipped": [
+        {
+          "raw_text": "fibfib(n) == fibfib(n-1) + fibfib(n-2) + fibfib(n-3).",
+          "reason": "non_literal_call_arg"
+        }
+      ]
+    },
+    "HumanEval/64": {
+      "task_id": "HumanEval/64",
+      "entry_point": "vowels_count",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "vowels_count(\"abcde\")",
+          "expected_repr": "2",
+          "source_format": "doctest",
+          "raw_text": ">>> vowels_count(\"abcde\")\n2"
+        },
+        {
+          "call": "vowels_count(\"ACEDY\")",
+          "expected_repr": "3",
+          "source_format": "doctest",
+          "raw_text": ">>> vowels_count(\"ACEDY\")\n3"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/65": {
+      "task_id": "HumanEval/65",
+      "entry_point": "circular_shift",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "circular_shift(12, 1)",
+          "expected_repr": "'21'",
+          "source_format": "doctest",
+          "raw_text": ">>> circular_shift(12, 1)\n\"21\""
+        },
+        {
+          "call": "circular_shift(12, 2)",
+          "expected_repr": "'12'",
+          "source_format": "doctest",
+          "raw_text": ">>> circular_shift(12, 2)\n\"12\""
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/66": {
+      "task_id": "HumanEval/66",
+      "entry_point": "digitSum",
+      "num_examples": 6,
+      "examples": [
+        {
+          "call": "digitSum(\"\")",
+          "expected_repr": "0",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "digitSum(\"\") => 0"
+        },
+        {
+          "call": "digitSum(\"abAB\")",
+          "expected_repr": "131",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "digitSum(\"abAB\") => 131"
+        },
+        {
+          "call": "digitSum(\"abcCd\")",
+          "expected_repr": "67",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "digitSum(\"abcCd\") => 67"
+        },
+        {
+          "call": "digitSum(\"helloE\")",
+          "expected_repr": "69",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "digitSum(\"helloE\") => 69"
+        },
+        {
+          "call": "digitSum(\"woArBld\")",
+          "expected_repr": "131",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "digitSum(\"woArBld\") => 131"
+        },
+        {
+          "call": "digitSum(\"aAaaaXa\")",
+          "expected_repr": "153",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "digitSum(\"aAaaaXa\") => 153"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/67": {
+      "task_id": "HumanEval/67",
+      "entry_point": "fruit_distribution",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "fruit_distribution(\"5 apples and 6 oranges\", 19)",
+          "expected_repr": "8",
+          "source_format": "inline_arrow",
+          "raw_text": "fruit_distribution(\"5 apples and 6 oranges\", 19) ->19 - 5 - 6 = 8"
+        },
+        {
+          "call": "fruit_distribution(\"0 apples and 1 oranges\",3)",
+          "expected_repr": "2",
+          "source_format": "inline_arrow",
+          "raw_text": "fruit_distribution(\"0 apples and 1 oranges\",3) -> 3 - 0 - 1 = 2"
+        },
+        {
+          "call": "fruit_distribution(\"2 apples and 3 oranges\", 100)",
+          "expected_repr": "95",
+          "source_format": "inline_arrow",
+          "raw_text": "fruit_distribution(\"2 apples and 3 oranges\", 100) -> 100 - 2 - 3 = 95"
+        },
+        {
+          "call": "fruit_distribution(\"100 apples and 1 oranges\",120)",
+          "expected_repr": "19",
+          "source_format": "inline_arrow",
+          "raw_text": "fruit_distribution(\"100 apples and 1 oranges\",120) -> 120 - 100 - 1 = 19"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/68": {
+      "task_id": "HumanEval/68",
+      "entry_point": "pluck",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "pluck([4,2,3])",
+          "expected_repr": "[2, 1]",
+          "source_format": "input_output_pair",
+          "raw_text": "Input: [4,2,3] | Output: [2, 1]"
+        },
+        {
+          "call": "pluck([1,2,3])",
+          "expected_repr": "[2, 1]",
+          "source_format": "input_output_pair",
+          "raw_text": "Input: [1,2,3] | Output: [2, 1]"
+        },
+        {
+          "call": "pluck([])",
+          "expected_repr": "[]",
+          "source_format": "input_output_pair",
+          "raw_text": "Input: [] | Output: []"
+        },
+        {
+          "call": "pluck([5, 0, 3, 0, 4, 2])",
+          "expected_repr": "[0, 1]",
+          "source_format": "input_output_pair",
+          "raw_text": "Input: [5, 0, 3, 0, 4, 2] | Output: [0, 1]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/69": {
+      "task_id": "HumanEval/69",
+      "entry_point": "search",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "search([4, 1, 2, 2, 3, 1])",
+          "expected_repr": "2",
+          "source_format": "inline_eq",
+          "raw_text": "search([4, 1, 2, 2, 3, 1]) == 2"
+        },
+        {
+          "call": "search([1, 2, 2, 3, 3, 3, 4, 4, 4])",
+          "expected_repr": "3",
+          "source_format": "inline_eq",
+          "raw_text": "search([1, 2, 2, 3, 3, 3, 4, 4, 4]) == 3"
+        },
+        {
+          "call": "search([5, 5, 4, 4, 4])",
+          "expected_repr": "-1",
+          "source_format": "inline_eq",
+          "raw_text": "search([5, 5, 4, 4, 4]) == -1"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/70": {
+      "task_id": "HumanEval/70",
+      "entry_point": "strange_sort_list",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "strange_sort_list([1, 2, 3, 4])",
+          "expected_repr": "[1, 4, 2, 3]",
+          "source_format": "inline_eq",
+          "raw_text": "strange_sort_list([1, 2, 3, 4]) == [1, 4, 2, 3]"
+        },
+        {
+          "call": "strange_sort_list([5, 5, 5, 5])",
+          "expected_repr": "[5, 5, 5, 5]",
+          "source_format": "inline_eq",
+          "raw_text": "strange_sort_list([5, 5, 5, 5]) == [5, 5, 5, 5]"
+        },
+        {
+          "call": "strange_sort_list([])",
+          "expected_repr": "[]",
+          "source_format": "inline_eq",
+          "raw_text": "strange_sort_list([]) == []"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/71": {
+      "task_id": "HumanEval/71",
+      "entry_point": "triangle_area",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "triangle_area(3, 4, 5)",
+          "expected_repr": "6.0",
+          "source_format": "inline_eq",
+          "raw_text": "triangle_area(3, 4, 5) == 6.00"
+        },
+        {
+          "call": "triangle_area(1, 2, 10)",
+          "expected_repr": "-1",
+          "source_format": "inline_eq",
+          "raw_text": "triangle_area(1, 2, 10) == -1"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/72": {
+      "task_id": "HumanEval/72",
+      "entry_point": "will_it_fly",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "will_it_fly([1, 2], 5)",
+          "expected_repr": "False",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "will_it_fly([1, 2], 5) ➞ False"
+        },
+        {
+          "call": "will_it_fly([3, 2, 3], 1)",
+          "expected_repr": "False",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "will_it_fly([3, 2, 3], 1) ➞ False"
+        },
+        {
+          "call": "will_it_fly([3, 2, 3], 9)",
+          "expected_repr": "True",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "will_it_fly([3, 2, 3], 9) ➞ True"
+        },
+        {
+          "call": "will_it_fly([3], 5)",
+          "expected_repr": "True",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "will_it_fly([3], 5) ➞ True"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/73": {
+      "task_id": "HumanEval/73",
+      "entry_point": "smallest_change",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "smallest_change([1,2,3,5,4,7,9,6])",
+          "expected_repr": "4",
+          "source_format": "inline_eq",
+          "raw_text": "smallest_change([1,2,3,5,4,7,9,6]) == 4"
+        },
+        {
+          "call": "smallest_change([1, 2, 3, 4, 3, 2, 2])",
+          "expected_repr": "1",
+          "source_format": "inline_eq",
+          "raw_text": "smallest_change([1, 2, 3, 4, 3, 2, 2]) == 1"
+        },
+        {
+          "call": "smallest_change([1, 2, 3, 2, 1])",
+          "expected_repr": "0",
+          "source_format": "inline_eq",
+          "raw_text": "smallest_change([1, 2, 3, 2, 1]) == 0"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/74": {
+      "task_id": "HumanEval/74",
+      "entry_point": "total_match",
+      "num_examples": 5,
+      "examples": [
+        {
+          "call": "total_match([], [])",
+          "expected_repr": "[]",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "total_match([], []) ➞ []"
+        },
+        {
+          "call": "total_match(['hi', 'admin'], ['hI', 'Hi'])",
+          "expected_repr": "['hI', 'Hi']",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "total_match(['hi', 'admin'], ['hI', 'Hi']) ➞ ['hI', 'Hi']"
+        },
+        {
+          "call": "total_match(['hi', 'admin'], ['hi', 'hi', 'admin', 'project'])",
+          "expected_repr": "['hi', 'admin']",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "total_match(['hi', 'admin'], ['hi', 'hi', 'admin', 'project']) ➞ ['hi', 'admin']"
+        },
+        {
+          "call": "total_match(['hi', 'admin'], ['hI', 'hi', 'hi'])",
+          "expected_repr": "['hI', 'hi', 'hi']",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "total_match(['hi', 'admin'], ['hI', 'hi', 'hi']) ➞ ['hI', 'hi', 'hi']"
+        },
+        {
+          "call": "total_match(['4'], ['1', '2', '3', '4', '5'])",
+          "expected_repr": "['4']",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "total_match(['4'], ['1', '2', '3', '4', '5']) ➞ ['4']"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/75": {
+      "task_id": "HumanEval/75",
+      "entry_point": "is_multiply_prime",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "is_multiply_prime(30)",
+          "expected_repr": "True",
+          "source_format": "inline_eq",
+          "raw_text": "is_multiply_prime(30) == True"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/76": {
+      "task_id": "HumanEval/76",
+      "entry_point": "is_simple_power",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": [
+        {
+          "raw_text": "is_simple_power(1, 4) => true",
+          "reason": "expected_not_literal"
+        },
+        {
+          "raw_text": "is_simple_power(2, 2) => true",
+          "reason": "expected_not_literal"
+        },
+        {
+          "raw_text": "is_simple_power(8, 2) => true",
+          "reason": "expected_not_literal"
+        },
+        {
+          "raw_text": "is_simple_power(3, 2) => false",
+          "reason": "expected_not_literal"
+        },
+        {
+          "raw_text": "is_simple_power(3, 1) => false",
+          "reason": "expected_not_literal"
+        },
+        {
+          "raw_text": "is_simple_power(5, 3) => false",
+          "reason": "expected_not_literal"
+        }
+      ]
+    },
+    "HumanEval/77": {
+      "task_id": "HumanEval/77",
+      "entry_point": "iscube",
+      "num_examples": 6,
+      "examples": [
+        {
+          "call": "iscube(1)",
+          "expected_repr": "True",
+          "source_format": "inline_double_arrow",
+          "raw_text": "iscube(1) ==> True"
+        },
+        {
+          "call": "iscube(2)",
+          "expected_repr": "False",
+          "source_format": "inline_double_arrow",
+          "raw_text": "iscube(2) ==> False"
+        },
+        {
+          "call": "iscube(-1)",
+          "expected_repr": "True",
+          "source_format": "inline_double_arrow",
+          "raw_text": "iscube(-1) ==> True"
+        },
+        {
+          "call": "iscube(64)",
+          "expected_repr": "True",
+          "source_format": "inline_double_arrow",
+          "raw_text": "iscube(64) ==> True"
+        },
+        {
+          "call": "iscube(0)",
+          "expected_repr": "True",
+          "source_format": "inline_double_arrow",
+          "raw_text": "iscube(0) ==> True"
+        },
+        {
+          "call": "iscube(180)",
+          "expected_repr": "False",
+          "source_format": "inline_double_arrow",
+          "raw_text": "iscube(180) ==> False"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/78": {
+      "task_id": "HumanEval/78",
+      "entry_point": "hex_key",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/79": {
+      "task_id": "HumanEval/79",
+      "entry_point": "decimal_to_binary",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "decimal_to_binary(15)",
+          "expected_repr": "'db1111db'",
+          "source_format": "comment_returns",
+          "raw_text": "decimal_to_binary(15)   # returns \"db1111db\""
+        },
+        {
+          "call": "decimal_to_binary(32)",
+          "expected_repr": "'db100000db'",
+          "source_format": "comment_returns",
+          "raw_text": "decimal_to_binary(32)   # returns \"db100000db\""
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/80": {
+      "task_id": "HumanEval/80",
+      "entry_point": "is_happy",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": [
+        {
+          "raw_text": "is_happy(a) => False",
+          "reason": "non_literal_call_arg"
+        },
+        {
+          "raw_text": "is_happy(aa) => False",
+          "reason": "non_literal_call_arg"
+        },
+        {
+          "raw_text": "is_happy(abcd) => True",
+          "reason": "non_literal_call_arg"
+        },
+        {
+          "raw_text": "is_happy(aabb) => False",
+          "reason": "non_literal_call_arg"
+        },
+        {
+          "raw_text": "is_happy(adb) => True",
+          "reason": "non_literal_call_arg"
+        },
+        {
+          "raw_text": "is_happy(xyy) => False",
+          "reason": "non_literal_call_arg"
+        }
+      ]
+    },
+    "HumanEval/81": {
+      "task_id": "HumanEval/81",
+      "entry_point": "numerical_letter_grade",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/82": {
+      "task_id": "HumanEval/82",
+      "entry_point": "prime_length",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "prime_length('Hello')",
+          "expected_repr": "True",
+          "source_format": "inline_eq",
+          "raw_text": "prime_length('Hello') == True"
+        },
+        {
+          "call": "prime_length('abcdcba')",
+          "expected_repr": "True",
+          "source_format": "inline_eq",
+          "raw_text": "prime_length('abcdcba') == True"
+        },
+        {
+          "call": "prime_length('kittens')",
+          "expected_repr": "True",
+          "source_format": "inline_eq",
+          "raw_text": "prime_length('kittens') == True"
+        },
+        {
+          "call": "prime_length('orange')",
+          "expected_repr": "False",
+          "source_format": "inline_eq",
+          "raw_text": "prime_length('orange') == False"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/83": {
+      "task_id": "HumanEval/83",
+      "entry_point": "starts_one_ends",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/84": {
+      "task_id": "HumanEval/84",
+      "entry_point": "solve",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/85": {
+      "task_id": "HumanEval/85",
+      "entry_point": "add",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "add([4, 2, 6, 7])",
+          "expected_repr": "2",
+          "source_format": "inline_double_arrow",
+          "raw_text": "add([4, 2, 6, 7]) ==> 2"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/86": {
+      "task_id": "HumanEval/86",
+      "entry_point": "anti_shuffle",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "anti_shuffle('Hi')",
+          "expected_repr": "'Hi'",
+          "source_format": "prose_returns",
+          "raw_text": "anti_shuffle('Hi') returns 'Hi'"
+        },
+        {
+          "call": "anti_shuffle('hello')",
+          "expected_repr": "'ehllo'",
+          "source_format": "prose_returns",
+          "raw_text": "anti_shuffle('hello') returns 'ehllo'"
+        },
+        {
+          "call": "anti_shuffle('Hello World!!!')",
+          "expected_repr": "'Hello !!!Wdlor'",
+          "source_format": "prose_returns",
+          "raw_text": "anti_shuffle('Hello World!!!') returns 'Hello !!!Wdlor'"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/87": {
+      "task_id": "HumanEval/87",
+      "entry_point": "get_row",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "get_row([], 1)",
+          "expected_repr": "[]",
+          "source_format": "inline_eq",
+          "raw_text": "get_row([], 1) == []"
+        },
+        {
+          "call": "get_row([[], [1], [1, 2, 3]], 3)",
+          "expected_repr": "[(2, 2)]",
+          "source_format": "inline_eq",
+          "raw_text": "get_row([[], [1], [1, 2, 3]], 3) == [(2, 2)]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/88": {
+      "task_id": "HumanEval/88",
+      "entry_point": "sort_array",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "sort_array([])",
+          "expected_repr": "[]",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "* sort_array([]) => []"
+        },
+        {
+          "call": "sort_array([5])",
+          "expected_repr": "[5]",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "* sort_array([5]) => [5]"
+        },
+        {
+          "call": "sort_array([2, 4, 3, 0, 1, 5])",
+          "expected_repr": "[0, 1, 2, 3, 4, 5]",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "* sort_array([2, 4, 3, 0, 1, 5]) => [0, 1, 2, 3, 4, 5]"
+        },
+        {
+          "call": "sort_array([2, 4, 3, 0, 1, 5, 6])",
+          "expected_repr": "[6, 5, 4, 3, 2, 1, 0]",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "* sort_array([2, 4, 3, 0, 1, 5, 6]) => [6, 5, 4, 3, 2, 1, 0]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/89": {
+      "task_id": "HumanEval/89",
+      "entry_point": "encrypt",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "encrypt('hi')",
+          "expected_repr": "'lm'",
+          "source_format": "prose_returns",
+          "raw_text": "encrypt('hi') returns 'lm'"
+        },
+        {
+          "call": "encrypt('asdfghjkl')",
+          "expected_repr": "'ewhjklnop'",
+          "source_format": "prose_returns",
+          "raw_text": "encrypt('asdfghjkl') returns 'ewhjklnop'"
+        },
+        {
+          "call": "encrypt('gf')",
+          "expected_repr": "'kj'",
+          "source_format": "prose_returns",
+          "raw_text": "encrypt('gf') returns 'kj'"
+        },
+        {
+          "call": "encrypt('et')",
+          "expected_repr": "'ix'",
+          "source_format": "prose_returns",
+          "raw_text": "encrypt('et') returns 'ix'"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/90": {
+      "task_id": "HumanEval/90",
+      "entry_point": "next_smallest",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "next_smallest([1, 2, 3, 4, 5])",
+          "expected_repr": "2",
+          "source_format": "inline_eq",
+          "raw_text": "next_smallest([1, 2, 3, 4, 5]) == 2"
+        },
+        {
+          "call": "next_smallest([5, 1, 4, 3, 2])",
+          "expected_repr": "2",
+          "source_format": "inline_eq",
+          "raw_text": "next_smallest([5, 1, 4, 3, 2]) == 2"
+        },
+        {
+          "call": "next_smallest([])",
+          "expected_repr": "None",
+          "source_format": "inline_eq",
+          "raw_text": "next_smallest([]) == None"
+        },
+        {
+          "call": "next_smallest([1, 1])",
+          "expected_repr": "None",
+          "source_format": "inline_eq",
+          "raw_text": "next_smallest([1, 1]) == None"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/91": {
+      "task_id": "HumanEval/91",
+      "entry_point": "is_bored",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "is_bored(\"Hello world\")",
+          "expected_repr": "0",
+          "source_format": "doctest",
+          "raw_text": ">>> is_bored(\"Hello world\")\n0"
+        },
+        {
+          "call": "is_bored(\"The sky is blue. The sun is shining. I love this weather\")",
+          "expected_repr": "1",
+          "source_format": "doctest",
+          "raw_text": ">>> is_bored(\"The sky is blue. The sun is shining. I love this weather\")\n1"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/92": {
+      "task_id": "HumanEval/92",
+      "entry_point": "any_int",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "any_int(5, 2, 7)",
+          "expected_repr": "True",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "any_int(5, 2, 7) ➞ True"
+        },
+        {
+          "call": "any_int(3, 2, 2)",
+          "expected_repr": "False",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "any_int(3, 2, 2) ➞ False"
+        },
+        {
+          "call": "any_int(3, -2, 1)",
+          "expected_repr": "True",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "any_int(3, -2, 1) ➞ True"
+        },
+        {
+          "call": "any_int(3.6, -2.2, 2)",
+          "expected_repr": "False",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "any_int(3.6, -2.2, 2) ➞ False"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/93": {
+      "task_id": "HumanEval/93",
+      "entry_point": "encode",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "encode('test')",
+          "expected_repr": "'TGST'",
+          "source_format": "doctest",
+          "raw_text": ">>> encode('test')\n'TGST'"
+        },
+        {
+          "call": "encode('This is a message')",
+          "expected_repr": "'tHKS KS C MGSSCGG'",
+          "source_format": "doctest",
+          "raw_text": ">>> encode('This is a message')\n'tHKS KS C MGSSCGG'"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/94": {
+      "task_id": "HumanEval/94",
+      "entry_point": "skjkasdkd",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/95": {
+      "task_id": "HumanEval/95",
+      "entry_point": "check_dict_case",
+      "num_examples": 5,
+      "examples": [
+        {
+          "call": "check_dict_case({\"a\":\"apple\", \"b\":\"banana\"})",
+          "expected_repr": "True",
+          "source_format": "prose_returns",
+          "raw_text": "check_dict_case({\"a\":\"apple\", \"b\":\"banana\"}) should return True."
+        },
+        {
+          "call": "check_dict_case({\"a\":\"apple\", \"A\":\"banana\", \"B\":\"banana\"})",
+          "expected_repr": "False",
+          "source_format": "prose_returns",
+          "raw_text": "check_dict_case({\"a\":\"apple\", \"A\":\"banana\", \"B\":\"banana\"}) should return False."
+        },
+        {
+          "call": "check_dict_case({\"a\":\"apple\", 8:\"banana\", \"a\":\"apple\"})",
+          "expected_repr": "False",
+          "source_format": "prose_returns",
+          "raw_text": "check_dict_case({\"a\":\"apple\", 8:\"banana\", \"a\":\"apple\"}) should return False."
+        },
+        {
+          "call": "check_dict_case({\"Name\":\"John\", \"Age\":\"36\", \"City\":\"Houston\"})",
+          "expected_repr": "False",
+          "source_format": "prose_returns",
+          "raw_text": "check_dict_case({\"Name\":\"John\", \"Age\":\"36\", \"City\":\"Houston\"}) should return False."
+        },
+        {
+          "call": "check_dict_case({\"STATE\":\"NC\", \"ZIP\":\"12345\" })",
+          "expected_repr": "True",
+          "source_format": "prose_returns",
+          "raw_text": "check_dict_case({\"STATE\":\"NC\", \"ZIP\":\"12345\" }) should return True."
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/96": {
+      "task_id": "HumanEval/96",
+      "entry_point": "count_up_to",
+      "num_examples": 6,
+      "examples": [
+        {
+          "call": "count_up_to(5)",
+          "expected_repr": "[2, 3]",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "count_up_to(5) => [2,3]"
+        },
+        {
+          "call": "count_up_to(11)",
+          "expected_repr": "[2, 3, 5, 7]",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "count_up_to(11) => [2,3,5,7]"
+        },
+        {
+          "call": "count_up_to(0)",
+          "expected_repr": "[]",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "count_up_to(0) => []"
+        },
+        {
+          "call": "count_up_to(20)",
+          "expected_repr": "[2, 3, 5, 7, 11, 13, 17, 19]",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "count_up_to(20) => [2,3,5,7,11,13,17,19]"
+        },
+        {
+          "call": "count_up_to(1)",
+          "expected_repr": "[]",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "count_up_to(1) => []"
+        },
+        {
+          "call": "count_up_to(18)",
+          "expected_repr": "[2, 3, 5, 7, 11, 13, 17]",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "count_up_to(18) => [2,3,5,7,11,13,17]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/97": {
+      "task_id": "HumanEval/97",
+      "entry_point": "multiply",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "multiply(148, 412)",
+          "expected_repr": "16",
+          "source_format": "prose_returns",
+          "raw_text": "multiply(148, 412) should return 16."
+        },
+        {
+          "call": "multiply(19, 28)",
+          "expected_repr": "72",
+          "source_format": "prose_returns",
+          "raw_text": "multiply(19, 28) should return 72."
+        },
+        {
+          "call": "multiply(2020, 1851)",
+          "expected_repr": "0",
+          "source_format": "prose_returns",
+          "raw_text": "multiply(2020, 1851) should return 0."
+        },
+        {
+          "call": "multiply(14,-15)",
+          "expected_repr": "20",
+          "source_format": "prose_returns",
+          "raw_text": "multiply(14,-15) should return 20."
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/98": {
+      "task_id": "HumanEval/98",
+      "entry_point": "count_upper",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "count_upper('aBCdEf')",
+          "expected_repr": "1",
+          "source_format": "prose_returns",
+          "raw_text": "count_upper('aBCdEf') returns 1"
+        },
+        {
+          "call": "count_upper('abcdefg')",
+          "expected_repr": "0",
+          "source_format": "prose_returns",
+          "raw_text": "count_upper('abcdefg') returns 0"
+        },
+        {
+          "call": "count_upper('dBBE')",
+          "expected_repr": "0",
+          "source_format": "prose_returns",
+          "raw_text": "count_upper('dBBE') returns 0"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/99": {
+      "task_id": "HumanEval/99",
+      "entry_point": "closest_integer",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "closest_integer(\"10\")",
+          "expected_repr": "10",
+          "source_format": "doctest",
+          "raw_text": ">>> closest_integer(\"10\")\n10"
+        },
+        {
+          "call": "closest_integer(\"15.3\")",
+          "expected_repr": "15",
+          "source_format": "doctest",
+          "raw_text": ">>> closest_integer(\"15.3\")\n15"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/100": {
+      "task_id": "HumanEval/100",
+      "entry_point": "make_a_pile",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "make_a_pile(3)",
+          "expected_repr": "[3, 5, 7]",
+          "source_format": "doctest",
+          "raw_text": ">>> make_a_pile(3)\n[3, 5, 7]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/101": {
+      "task_id": "HumanEval/101",
+      "entry_point": "words_string",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "words_string(\"Hi, my name is John\")",
+          "expected_repr": "['Hi', 'my', 'name', 'is', 'John']",
+          "source_format": "inline_eq",
+          "raw_text": "words_string(\"Hi, my name is John\") == [\"Hi\", \"my\", \"name\", \"is\", \"John\"]"
+        },
+        {
+          "call": "words_string(\"One, two, three, four, five, six\")",
+          "expected_repr": "['One', 'two', 'three', 'four', 'five', 'six']",
+          "source_format": "inline_eq",
+          "raw_text": "words_string(\"One, two, three, four, five, six\") == [\"One\", \"two\", \"three\", \"four\", \"five\", \"six\"]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/102": {
+      "task_id": "HumanEval/102",
+      "entry_point": "choose_num",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "choose_num(12, 15)",
+          "expected_repr": "14",
+          "source_format": "inline_single_eq",
+          "raw_text": "choose_num(12, 15) = 14"
+        },
+        {
+          "call": "choose_num(13, 12)",
+          "expected_repr": "-1",
+          "source_format": "inline_single_eq",
+          "raw_text": "choose_num(13, 12) = -1"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/103": {
+      "task_id": "HumanEval/103",
+      "entry_point": "rounded_avg",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "rounded_avg(1, 5)",
+          "expected_repr": "'0b11'",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "rounded_avg(1, 5) => \"0b11\""
+        },
+        {
+          "call": "rounded_avg(7, 5)",
+          "expected_repr": "-1",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "rounded_avg(7, 5) => -1"
+        },
+        {
+          "call": "rounded_avg(10, 20)",
+          "expected_repr": "'0b1111'",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "rounded_avg(10, 20) => \"0b1111\""
+        },
+        {
+          "call": "rounded_avg(20, 33)",
+          "expected_repr": "'0b11010'",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "rounded_avg(20, 33) => \"0b11010\""
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/104": {
+      "task_id": "HumanEval/104",
+      "entry_point": "unique_digits",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "unique_digits([15, 33, 1422, 1])",
+          "expected_repr": "[1, 15, 33]",
+          "source_format": "doctest",
+          "raw_text": ">>> unique_digits([15, 33, 1422, 1])\n[1, 15, 33]"
+        },
+        {
+          "call": "unique_digits([152, 323, 1422, 10])",
+          "expected_repr": "[]",
+          "source_format": "doctest",
+          "raw_text": ">>> unique_digits([152, 323, 1422, 10])\n[]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/105": {
+      "task_id": "HumanEval/105",
+      "entry_point": "by_length",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/106": {
+      "task_id": "HumanEval/106",
+      "entry_point": "f",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "f(5)",
+          "expected_repr": "[1, 2, 6, 24, 15]",
+          "source_format": "inline_eq",
+          "raw_text": "f(5) == [1, 2, 6, 24, 15]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/107": {
+      "task_id": "HumanEval/107",
+      "entry_point": "even_odd_palindrome",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "even_odd_palindrome(3)",
+          "expected_repr": "(1, 2)",
+          "source_format": "input_output_pair",
+          "raw_text": "Input: 3 | Output: (1, 2)"
+        },
+        {
+          "call": "even_odd_palindrome(12)",
+          "expected_repr": "(4, 6)",
+          "source_format": "input_output_pair",
+          "raw_text": "Input: 12 | Output: (4, 6)"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/108": {
+      "task_id": "HumanEval/108",
+      "entry_point": "count_nums",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "count_nums([])",
+          "expected_repr": "0",
+          "source_format": "doctest_eq",
+          "raw_text": ">>> count_nums([]) == 0"
+        },
+        {
+          "call": "count_nums([-1, 11, -11])",
+          "expected_repr": "1",
+          "source_format": "doctest_eq",
+          "raw_text": ">>> count_nums([-1, 11, -11]) == 1"
+        },
+        {
+          "call": "count_nums([1, 1, 2])",
+          "expected_repr": "3",
+          "source_format": "doctest_eq",
+          "raw_text": ">>> count_nums([1, 1, 2]) == 3"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/109": {
+      "task_id": "HumanEval/109",
+      "entry_point": "move_one_ball",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "move_one_ball([3, 4, 5, 1, 2])",
+          "expected_repr": "True",
+          "source_format": "inline_double_arrow",
+          "raw_text": "move_one_ball([3, 4, 5, 1, 2])==>True"
+        },
+        {
+          "call": "move_one_ball([3, 5, 4, 1, 2])",
+          "expected_repr": "False",
+          "source_format": "inline_double_arrow",
+          "raw_text": "move_one_ball([3, 5, 4, 1, 2])==>False"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/110": {
+      "task_id": "HumanEval/110",
+      "entry_point": "exchange",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "exchange([1, 2, 3, 4], [1, 2, 3, 4])",
+          "expected_repr": "'YES'",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "exchange([1, 2, 3, 4], [1, 2, 3, 4]) => \"YES\""
+        },
+        {
+          "call": "exchange([1, 2, 3, 4], [1, 5, 3, 4])",
+          "expected_repr": "'NO'",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "exchange([1, 2, 3, 4], [1, 5, 3, 4]) => \"NO\""
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/111": {
+      "task_id": "HumanEval/111",
+      "entry_point": "histogram",
+      "num_examples": 5,
+      "examples": [
+        {
+          "call": "histogram('a b c')",
+          "expected_repr": "{'a': 1, 'b': 1, 'c': 1}",
+          "source_format": "inline_eq",
+          "raw_text": "histogram('a b c') == {'a': 1, 'b': 1, 'c': 1}"
+        },
+        {
+          "call": "histogram('a b b a')",
+          "expected_repr": "{'a': 2, 'b': 2}",
+          "source_format": "inline_eq",
+          "raw_text": "histogram('a b b a') == {'a': 2, 'b': 2}"
+        },
+        {
+          "call": "histogram('a b c a b')",
+          "expected_repr": "{'a': 2, 'b': 2}",
+          "source_format": "inline_eq",
+          "raw_text": "histogram('a b c a b') == {'a': 2, 'b': 2}"
+        },
+        {
+          "call": "histogram('b b b b a')",
+          "expected_repr": "{'b': 4}",
+          "source_format": "inline_eq",
+          "raw_text": "histogram('b b b b a') == {'b': 4}"
+        },
+        {
+          "call": "histogram('')",
+          "expected_repr": "{}",
+          "source_format": "inline_eq",
+          "raw_text": "histogram('') == {}"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/112": {
+      "task_id": "HumanEval/112",
+      "entry_point": "reverse_delete",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/113": {
+      "task_id": "HumanEval/113",
+      "entry_point": "odd_count",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "odd_count(['1234567'])",
+          "expected_repr": "['the number of odd elements 4n the str4ng 4 of the 4nput.']",
+          "source_format": "doctest",
+          "raw_text": ">>> odd_count(['1234567'])\n[\"the number of odd elements 4n the str4ng 4 of the 4nput.\"]"
+        },
+        {
+          "call": "odd_count(['3',\"11111111\"])",
+          "expected_repr": "['the number of odd elements 1n the str1ng 1 of the 1nput.', 'the number of odd elements 8n the str8ng 8 of the 8nput.']",
+          "source_format": "doctest",
+          "raw_text": ">>> odd_count(['3',\"11111111\"])\n[\"the number of odd elements 1n the str1ng 1 of the 1nput.\",\n \"the number of odd elements 8n the str8ng 8 of the 8nput.\"]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/114": {
+      "task_id": "HumanEval/114",
+      "entry_point": "minSubArraySum",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "minSubArraySum([2, 3, 4, 1, 2, 4])",
+          "expected_repr": "1",
+          "source_format": "inline_eq",
+          "raw_text": "minSubArraySum([2, 3, 4, 1, 2, 4]) == 1"
+        },
+        {
+          "call": "minSubArraySum([-1, -2, -3])",
+          "expected_repr": "-6",
+          "source_format": "inline_eq",
+          "raw_text": "minSubArraySum([-1, -2, -3]) == -6"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/115": {
+      "task_id": "HumanEval/115",
+      "entry_point": "max_fill",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/116": {
+      "task_id": "HumanEval/116",
+      "entry_point": "sort_array",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "sort_array([1, 5, 2, 3, 4])",
+          "expected_repr": "[1, 2, 3, 4, 5]",
+          "source_format": "doctest_eq",
+          "raw_text": ">>> sort_array([1, 5, 2, 3, 4]) == [1, 2, 3, 4, 5]"
+        },
+        {
+          "call": "sort_array([-2, -3, -4, -5, -6])",
+          "expected_repr": "[-6, -5, -4, -3, -2]",
+          "source_format": "doctest_eq",
+          "raw_text": ">>> sort_array([-2, -3, -4, -5, -6]) == [-6, -5, -4, -3, -2]"
+        }
+      ],
+      "skipped": [
+        {
+          "raw_text": ">>> sort_array([1, 0, 2, 3, 4]) [0, 1, 2, 3, 4]",
+          "reason": "not_a_call"
+        }
+      ]
+    },
+    "HumanEval/117": {
+      "task_id": "HumanEval/117",
+      "entry_point": "select_words",
+      "num_examples": 5,
+      "examples": [
+        {
+          "call": "select_words(\"Mary had a little lamb\", 4)",
+          "expected_repr": "['little']",
+          "source_format": "inline_double_arrow",
+          "raw_text": "select_words(\"Mary had a little lamb\", 4) ==> [\"little\"]"
+        },
+        {
+          "call": "select_words(\"Mary had a little lamb\", 3)",
+          "expected_repr": "['Mary', 'lamb']",
+          "source_format": "inline_double_arrow",
+          "raw_text": "select_words(\"Mary had a little lamb\", 3) ==> [\"Mary\", \"lamb\"]"
+        },
+        {
+          "call": "select_words(\"simple white space\", 2)",
+          "expected_repr": "[]",
+          "source_format": "inline_double_arrow",
+          "raw_text": "select_words(\"simple white space\", 2) ==> []"
+        },
+        {
+          "call": "select_words(\"Hello world\", 4)",
+          "expected_repr": "['world']",
+          "source_format": "inline_double_arrow",
+          "raw_text": "select_words(\"Hello world\", 4) ==> [\"world\"]"
+        },
+        {
+          "call": "select_words(\"Uncle sam\", 3)",
+          "expected_repr": "['Uncle']",
+          "source_format": "inline_double_arrow",
+          "raw_text": "select_words(\"Uncle sam\", 3) ==> [\"Uncle\"]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/118": {
+      "task_id": "HumanEval/118",
+      "entry_point": "get_closest_vowel",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "get_closest_vowel(\"yogurt\")",
+          "expected_repr": "'u'",
+          "source_format": "inline_double_arrow",
+          "raw_text": "get_closest_vowel(\"yogurt\") ==> \"u\""
+        },
+        {
+          "call": "get_closest_vowel(\"FULL\")",
+          "expected_repr": "'U'",
+          "source_format": "inline_double_arrow",
+          "raw_text": "get_closest_vowel(\"FULL\") ==> \"U\""
+        },
+        {
+          "call": "get_closest_vowel(\"quick\")",
+          "expected_repr": "''",
+          "source_format": "inline_double_arrow",
+          "raw_text": "get_closest_vowel(\"quick\") ==> \"\""
+        },
+        {
+          "call": "get_closest_vowel(\"ab\")",
+          "expected_repr": "''",
+          "source_format": "inline_double_arrow",
+          "raw_text": "get_closest_vowel(\"ab\") ==> \"\""
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/119": {
+      "task_id": "HumanEval/119",
+      "entry_point": "match_parens",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "match_parens(['()(', ')'])",
+          "expected_repr": "'Yes'",
+          "source_format": "inline_eq",
+          "raw_text": "match_parens(['()(', ')']) == 'Yes'"
+        },
+        {
+          "call": "match_parens([')', ')'])",
+          "expected_repr": "'No'",
+          "source_format": "inline_eq",
+          "raw_text": "match_parens([')', ')']) == 'No'"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/120": {
+      "task_id": "HumanEval/120",
+      "entry_point": "maximum",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/121": {
+      "task_id": "HumanEval/121",
+      "entry_point": "solution",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "solution([5, 8, 7, 1])",
+          "expected_repr": "12",
+          "source_format": "inline_double_arrow",
+          "raw_text": "solution([5, 8, 7, 1]) ==> 12"
+        },
+        {
+          "call": "solution([3, 3, 3, 3, 3])",
+          "expected_repr": "9",
+          "source_format": "inline_double_arrow",
+          "raw_text": "solution([3, 3, 3, 3, 3]) ==> 9"
+        },
+        {
+          "call": "solution([30, 13, 24, 321])",
+          "expected_repr": "0",
+          "source_format": "inline_double_arrow",
+          "raw_text": "solution([30, 13, 24, 321]) ==>0"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/122": {
+      "task_id": "HumanEval/122",
+      "entry_point": "add_elements",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/123": {
+      "task_id": "HumanEval/123",
+      "entry_point": "get_odd_collatz",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "get_odd_collatz(5)",
+          "expected_repr": "[1, 5]",
+          "source_format": "prose_returns",
+          "raw_text": "get_odd_collatz(5) returns [1, 5] # The collatz sequence for 5 is [5, 16, 8, 4, 2, 1], so the odd numbers are only 1, and 5."
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/124": {
+      "task_id": "HumanEval/124",
+      "entry_point": "valid_date",
+      "num_examples": 5,
+      "examples": [
+        {
+          "call": "valid_date('03-11-2000')",
+          "expected_repr": "True",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "valid_date('03-11-2000') => True"
+        },
+        {
+          "call": "valid_date('15-01-2012')",
+          "expected_repr": "False",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "valid_date('15-01-2012') => False"
+        },
+        {
+          "call": "valid_date('04-0-2040')",
+          "expected_repr": "False",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "valid_date('04-0-2040') => False"
+        },
+        {
+          "call": "valid_date('06-04-2020')",
+          "expected_repr": "True",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "valid_date('06-04-2020') => True"
+        },
+        {
+          "call": "valid_date('06/04/2020')",
+          "expected_repr": "False",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "valid_date('06/04/2020') => False"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/125": {
+      "task_id": "HumanEval/125",
+      "entry_point": "split_words",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "split_words(\"Hello world!\")",
+          "expected_repr": "['Hello', 'world!']",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "split_words(\"Hello world!\") ➞ [\"Hello\", \"world!\"]"
+        },
+        {
+          "call": "split_words(\"Hello,world!\")",
+          "expected_repr": "['Hello', 'world!']",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "split_words(\"Hello,world!\") ➞ [\"Hello\", \"world!\"]"
+        },
+        {
+          "call": "split_words(\"abcdef\")",
+          "expected_repr": "3",
+          "source_format": "inline_eq",
+          "raw_text": "split_words(\"abcdef\") == 3"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/126": {
+      "task_id": "HumanEval/126",
+      "entry_point": "is_sorted",
+      "num_examples": 8,
+      "examples": [
+        {
+          "call": "is_sorted([5])",
+          "expected_repr": "True",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "is_sorted([5]) ➞ True"
+        },
+        {
+          "call": "is_sorted([1, 2, 3, 4, 5])",
+          "expected_repr": "True",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "is_sorted([1, 2, 3, 4, 5]) ➞ True"
+        },
+        {
+          "call": "is_sorted([1, 3, 2, 4, 5])",
+          "expected_repr": "False",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "is_sorted([1, 3, 2, 4, 5]) ➞ False"
+        },
+        {
+          "call": "is_sorted([1, 2, 3, 4, 5, 6])",
+          "expected_repr": "True",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "is_sorted([1, 2, 3, 4, 5, 6]) ➞ True"
+        },
+        {
+          "call": "is_sorted([1, 2, 3, 4, 5, 6, 7])",
+          "expected_repr": "True",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "is_sorted([1, 2, 3, 4, 5, 6, 7]) ➞ True"
+        },
+        {
+          "call": "is_sorted([1, 3, 2, 4, 5, 6, 7])",
+          "expected_repr": "False",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "is_sorted([1, 3, 2, 4, 5, 6, 7]) ➞ False"
+        },
+        {
+          "call": "is_sorted([1, 2, 2, 3, 3, 4])",
+          "expected_repr": "True",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "is_sorted([1, 2, 2, 3, 3, 4]) ➞ True"
+        },
+        {
+          "call": "is_sorted([1, 2, 2, 2, 3, 4])",
+          "expected_repr": "False",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "is_sorted([1, 2, 2, 2, 3, 4]) ➞ False"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/127": {
+      "task_id": "HumanEval/127",
+      "entry_point": "intersection",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "intersection((1, 2), (2, 3))",
+          "expected_repr": "'NO'",
+          "source_format": "inline_double_arrow",
+          "raw_text": "intersection((1, 2), (2, 3)) ==> \"NO\""
+        },
+        {
+          "call": "intersection((-1, 1), (0, 4))",
+          "expected_repr": "'NO'",
+          "source_format": "inline_double_arrow",
+          "raw_text": "intersection((-1, 1), (0, 4)) ==> \"NO\""
+        },
+        {
+          "call": "intersection((-3, -1), (-5, 5))",
+          "expected_repr": "'YES'",
+          "source_format": "inline_double_arrow",
+          "raw_text": "intersection((-3, -1), (-5, 5)) ==> \"YES\""
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/128": {
+      "task_id": "HumanEval/128",
+      "entry_point": "prod_signs",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "prod_signs([1, 2, 2, -4])",
+          "expected_repr": "-9",
+          "source_format": "doctest_eq",
+          "raw_text": ">>> prod_signs([1, 2, 2, -4]) == -9"
+        },
+        {
+          "call": "prod_signs([0, 1])",
+          "expected_repr": "0",
+          "source_format": "doctest_eq",
+          "raw_text": ">>> prod_signs([0, 1]) == 0"
+        },
+        {
+          "call": "prod_signs([])",
+          "expected_repr": "None",
+          "source_format": "doctest_eq",
+          "raw_text": ">>> prod_signs([]) == None"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/129": {
+      "task_id": "HumanEval/129",
+      "entry_point": "minPath",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/130": {
+      "task_id": "HumanEval/130",
+      "entry_point": "tri",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "tri(1)",
+          "expected_repr": "3",
+          "source_format": "inline_single_eq",
+          "raw_text": "tri(1) = 3"
+        },
+        {
+          "call": "tri(2)",
+          "expected_repr": "2",
+          "source_format": "inline_single_eq",
+          "raw_text": "tri(2) = 1 + (2 / 2) = 2"
+        },
+        {
+          "call": "tri(4)",
+          "expected_repr": "3",
+          "source_format": "inline_single_eq",
+          "raw_text": "tri(4) = 3"
+        },
+        {
+          "call": "tri(3)",
+          "expected_repr": "[1, 3, 2, 8]",
+          "source_format": "inline_single_eq",
+          "raw_text": "tri(3) = [1, 3, 2, 8]"
+        }
+      ],
+      "skipped": [
+        {
+          "raw_text": "tri(n) = 1 + n / 2, if n is even.",
+          "reason": "non_literal_call_arg"
+        },
+        {
+          "raw_text": "tri(n) =  tri(n - 1) + tri(n - 2) + tri(n + 1), if n is odd.",
+          "reason": "non_literal_call_arg"
+        },
+        {
+          "raw_text": "tri(3) = tri(2) + tri(1) + tri(4)",
+          "reason": "expected_not_literal"
+        }
+      ]
+    },
+    "HumanEval/131": {
+      "task_id": "HumanEval/131",
+      "entry_point": "digits",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "digits(1)",
+          "expected_repr": "1",
+          "source_format": "inline_eq",
+          "raw_text": "digits(1)  == 1"
+        },
+        {
+          "call": "digits(4)",
+          "expected_repr": "0",
+          "source_format": "inline_eq",
+          "raw_text": "digits(4)  == 0"
+        },
+        {
+          "call": "digits(235)",
+          "expected_repr": "15",
+          "source_format": "inline_eq",
+          "raw_text": "digits(235) == 15"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/132": {
+      "task_id": "HumanEval/132",
+      "entry_point": "is_nested",
+      "num_examples": 6,
+      "examples": [
+        {
+          "call": "is_nested('[[]]')",
+          "expected_repr": "True",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "is_nested('[[]]') ➞ True"
+        },
+        {
+          "call": "is_nested('[]]]]]]][[[[[]')",
+          "expected_repr": "False",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "is_nested('[]]]]]]][[[[[]') ➞ False"
+        },
+        {
+          "call": "is_nested('[][]')",
+          "expected_repr": "False",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "is_nested('[][]') ➞ False"
+        },
+        {
+          "call": "is_nested('[]')",
+          "expected_repr": "False",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "is_nested('[]') ➞ False"
+        },
+        {
+          "call": "is_nested('[[][]]')",
+          "expected_repr": "True",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "is_nested('[[][]]') ➞ True"
+        },
+        {
+          "call": "is_nested('[[]][[')",
+          "expected_repr": "True",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "is_nested('[[]][[') ➞ True"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/133": {
+      "task_id": "HumanEval/133",
+      "entry_point": "sum_squares",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/134": {
+      "task_id": "HumanEval/134",
+      "entry_point": "check_if_last_char_is_a_letter",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "check_if_last_char_is_a_letter(\"apple pie\")",
+          "expected_repr": "False",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "check_if_last_char_is_a_letter(\"apple pie\") ➞ False"
+        },
+        {
+          "call": "check_if_last_char_is_a_letter(\"apple pi e\")",
+          "expected_repr": "True",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "check_if_last_char_is_a_letter(\"apple pi e\") ➞ True"
+        },
+        {
+          "call": "check_if_last_char_is_a_letter(\"apple pi e \")",
+          "expected_repr": "False",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "check_if_last_char_is_a_letter(\"apple pi e \") ➞ False"
+        },
+        {
+          "call": "check_if_last_char_is_a_letter(\"\")",
+          "expected_repr": "False",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "check_if_last_char_is_a_letter(\"\") ➞ False"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/135": {
+      "task_id": "HumanEval/135",
+      "entry_point": "can_arrange",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "can_arrange([1,2,4,3,5])",
+          "expected_repr": "3",
+          "source_format": "inline_single_eq",
+          "raw_text": "can_arrange([1,2,4,3,5]) = 3"
+        },
+        {
+          "call": "can_arrange([1,2,3])",
+          "expected_repr": "-1",
+          "source_format": "inline_single_eq",
+          "raw_text": "can_arrange([1,2,3]) = -1"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/136": {
+      "task_id": "HumanEval/136",
+      "entry_point": "largest_smallest_integers",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "largest_smallest_integers([2, 4, 1, 3, 5, 7])",
+          "expected_repr": "(None, 1)",
+          "source_format": "inline_eq",
+          "raw_text": "largest_smallest_integers([2, 4, 1, 3, 5, 7]) == (None, 1)"
+        },
+        {
+          "call": "largest_smallest_integers([])",
+          "expected_repr": "(None, None)",
+          "source_format": "inline_eq",
+          "raw_text": "largest_smallest_integers([]) == (None, None)"
+        },
+        {
+          "call": "largest_smallest_integers([0])",
+          "expected_repr": "(None, None)",
+          "source_format": "inline_eq",
+          "raw_text": "largest_smallest_integers([0]) == (None, None)"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/137": {
+      "task_id": "HumanEval/137",
+      "entry_point": "compare_one",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "compare_one(1, 2.5)",
+          "expected_repr": "2.5",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "compare_one(1, 2.5) ➞ 2.5"
+        },
+        {
+          "call": "compare_one(1, \"2,3\")",
+          "expected_repr": "'2,3'",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "compare_one(1, \"2,3\") ➞ \"2,3\""
+        },
+        {
+          "call": "compare_one(\"5,1\", \"6\")",
+          "expected_repr": "'6'",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "compare_one(\"5,1\", \"6\") ➞ \"6\""
+        },
+        {
+          "call": "compare_one(\"1\", 1)",
+          "expected_repr": "None",
+          "source_format": "inline_unicode_arrow",
+          "raw_text": "compare_one(\"1\", 1) ➞ None"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/138": {
+      "task_id": "HumanEval/138",
+      "entry_point": "is_equal_to_sum_even",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "is_equal_to_sum_even(4)",
+          "expected_repr": "False",
+          "source_format": "inline_eq",
+          "raw_text": "is_equal_to_sum_even(4) == False"
+        },
+        {
+          "call": "is_equal_to_sum_even(6)",
+          "expected_repr": "False",
+          "source_format": "inline_eq",
+          "raw_text": "is_equal_to_sum_even(6) == False"
+        },
+        {
+          "call": "is_equal_to_sum_even(8)",
+          "expected_repr": "True",
+          "source_format": "inline_eq",
+          "raw_text": "is_equal_to_sum_even(8) == True"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/139": {
+      "task_id": "HumanEval/139",
+      "entry_point": "special_factorial",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "special_factorial(4)",
+          "expected_repr": "288",
+          "source_format": "doctest",
+          "raw_text": ">>> special_factorial(4)\n288"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/140": {
+      "task_id": "HumanEval/140",
+      "entry_point": "fix_spaces",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "fix_spaces(\"Example\")",
+          "expected_repr": "'Example'",
+          "source_format": "inline_eq",
+          "raw_text": "fix_spaces(\"Example\") == \"Example\""
+        },
+        {
+          "call": "fix_spaces(\"Example 1\")",
+          "expected_repr": "'Example_1'",
+          "source_format": "inline_eq",
+          "raw_text": "fix_spaces(\"Example 1\") == \"Example_1\""
+        },
+        {
+          "call": "fix_spaces(\" Example 2\")",
+          "expected_repr": "'_Example_2'",
+          "source_format": "inline_eq",
+          "raw_text": "fix_spaces(\" Example 2\") == \"_Example_2\""
+        },
+        {
+          "call": "fix_spaces(\" Example   3\")",
+          "expected_repr": "'_Example-3'",
+          "source_format": "inline_eq",
+          "raw_text": "fix_spaces(\" Example   3\") == \"_Example-3\""
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/141": {
+      "task_id": "HumanEval/141",
+      "entry_point": "file_name_check",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/142": {
+      "task_id": "HumanEval/142",
+      "entry_point": "sum_squares",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/143": {
+      "task_id": "HumanEval/143",
+      "entry_point": "words_in_sentence",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "words_in_sentence(sentence = \"This is a test\")",
+          "expected_repr": "'is'",
+          "source_format": "input_output_pair",
+          "raw_text": "Input: sentence = \"This is a test\" | Output: \"is\""
+        },
+        {
+          "call": "words_in_sentence(sentence = \"lets go for swimming\")",
+          "expected_repr": "'go for'",
+          "source_format": "input_output_pair",
+          "raw_text": "Input: sentence = \"lets go for swimming\" | Output: \"go for\""
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/144": {
+      "task_id": "HumanEval/144",
+      "entry_point": "simplify",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "simplify(\"1/5\", \"5/1\")",
+          "expected_repr": "True",
+          "source_format": "inline_single_eq",
+          "raw_text": "simplify(\"1/5\", \"5/1\") = True"
+        },
+        {
+          "call": "simplify(\"1/6\", \"2/1\")",
+          "expected_repr": "False",
+          "source_format": "inline_single_eq",
+          "raw_text": "simplify(\"1/6\", \"2/1\") = False"
+        },
+        {
+          "call": "simplify(\"7/10\", \"10/2\")",
+          "expected_repr": "False",
+          "source_format": "inline_single_eq",
+          "raw_text": "simplify(\"7/10\", \"10/2\") = False"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/145": {
+      "task_id": "HumanEval/145",
+      "entry_point": "order_by_points",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "order_by_points([1, 11, -1, -11, -12])",
+          "expected_repr": "[-1, -11, 1, -12, 11]",
+          "source_format": "doctest_eq",
+          "raw_text": ">>> order_by_points([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]"
+        },
+        {
+          "call": "order_by_points([])",
+          "expected_repr": "[]",
+          "source_format": "doctest_eq",
+          "raw_text": ">>> order_by_points([]) == []"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/146": {
+      "task_id": "HumanEval/146",
+      "entry_point": "specialFilter",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "specialFilter([15, -73, 14, -15])",
+          "expected_repr": "1",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "specialFilter([15, -73, 14, -15]) => 1"
+        },
+        {
+          "call": "specialFilter([33, -2, -3, 45, 21, 109])",
+          "expected_repr": "2",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "specialFilter([33, -2, -3, 45, 21, 109]) => 2"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/147": {
+      "task_id": "HumanEval/147",
+      "entry_point": "get_max_triples",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "get_max_triples(n = 5)",
+          "expected_repr": "1",
+          "source_format": "input_output_pair",
+          "raw_text": "Input: n = 5 | Output: 1"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/148": {
+      "task_id": "HumanEval/148",
+      "entry_point": "bf",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "bf(\"Jupiter\", \"Neptune\")",
+          "expected_repr": "('Saturn', 'Uranus')",
+          "source_format": "inline_double_arrow",
+          "raw_text": "bf(\"Jupiter\", \"Neptune\") ==> (\"Saturn\", \"Uranus\")"
+        },
+        {
+          "call": "bf(\"Earth\", \"Mercury\")",
+          "expected_repr": "'Venus'",
+          "source_format": "inline_double_arrow",
+          "raw_text": "bf(\"Earth\", \"Mercury\") ==> (\"Venus\")"
+        },
+        {
+          "call": "bf(\"Mercury\", \"Uranus\")",
+          "expected_repr": "('Venus', 'Earth', 'Mars', 'Jupiter', 'Saturn')",
+          "source_format": "inline_double_arrow",
+          "raw_text": "bf(\"Mercury\", \"Uranus\") ==> (\"Venus\", \"Earth\", \"Mars\", \"Jupiter\", \"Saturn\")"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/149": {
+      "task_id": "HumanEval/149",
+      "entry_point": "sorted_list_sum",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/150": {
+      "task_id": "HumanEval/150",
+      "entry_point": "x_or_y",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "x_or_y(7, 34, 12)",
+          "expected_repr": "34",
+          "source_format": "inline_eq",
+          "raw_text": "for x_or_y(7, 34, 12) == 34"
+        },
+        {
+          "call": "x_or_y(15, 8, 5)",
+          "expected_repr": "5",
+          "source_format": "inline_eq",
+          "raw_text": "for x_or_y(15, 8, 5) == 5"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/151": {
+      "task_id": "HumanEval/151",
+      "entry_point": "double_the_difference",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "double_the_difference([1, 3, 2, 0])",
+          "expected_repr": "10",
+          "source_format": "inline_eq",
+          "raw_text": "double_the_difference([1, 3, 2, 0]) == 1 + 9 + 0 + 0 = 10"
+        },
+        {
+          "call": "double_the_difference([-1, -2, 0])",
+          "expected_repr": "0",
+          "source_format": "inline_eq",
+          "raw_text": "double_the_difference([-1, -2, 0]) == 0"
+        },
+        {
+          "call": "double_the_difference([9, -2])",
+          "expected_repr": "81",
+          "source_format": "inline_eq",
+          "raw_text": "double_the_difference([9, -2]) == 81"
+        },
+        {
+          "call": "double_the_difference([0])",
+          "expected_repr": "0",
+          "source_format": "inline_eq",
+          "raw_text": "double_the_difference([0]) == 0"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/152": {
+      "task_id": "HumanEval/152",
+      "entry_point": "compare",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "compare([1,2,3,4,5,1],[1,2,3,4,2,-2])",
+          "expected_repr": "[0, 0, 0, 0, 3, 3]",
+          "source_format": "inline_arrow",
+          "raw_text": "compare([1,2,3,4,5,1],[1,2,3,4,2,-2]) -> [0,0,0,0,3,3]"
+        },
+        {
+          "call": "compare([0,5,0,0,0,4],[4,1,1,0,0,-2])",
+          "expected_repr": "[4, 4, 1, 0, 0, 6]",
+          "source_format": "inline_arrow",
+          "raw_text": "compare([0,5,0,0,0,4],[4,1,1,0,0,-2]) -> [4,4,1,0,0,6]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/153": {
+      "task_id": "HumanEval/153",
+      "entry_point": "Strongest_Extension",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "Strongest_Extension('my_class', ['AA', 'Be', 'CC'])",
+          "expected_repr": "'my_class.AA'",
+          "source_format": "inline_eq",
+          "raw_text": "for Strongest_Extension('my_class', ['AA', 'Be', 'CC']) == 'my_class.AA'"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/154": {
+      "task_id": "HumanEval/154",
+      "entry_point": "cycpattern_check",
+      "num_examples": 6,
+      "examples": [
+        {
+          "call": "cycpattern_check(\"abcd\",\"abd\")",
+          "expected_repr": "False",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "cycpattern_check(\"abcd\",\"abd\") => False"
+        },
+        {
+          "call": "cycpattern_check(\"hello\",\"ell\")",
+          "expected_repr": "True",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "cycpattern_check(\"hello\",\"ell\") => True"
+        },
+        {
+          "call": "cycpattern_check(\"whassup\",\"psus\")",
+          "expected_repr": "False",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "cycpattern_check(\"whassup\",\"psus\") => False"
+        },
+        {
+          "call": "cycpattern_check(\"abab\",\"baa\")",
+          "expected_repr": "True",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "cycpattern_check(\"abab\",\"baa\") => True"
+        },
+        {
+          "call": "cycpattern_check(\"efef\",\"eeff\")",
+          "expected_repr": "False",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "cycpattern_check(\"efef\",\"eeff\") => False"
+        },
+        {
+          "call": "cycpattern_check(\"himenss\",\"simen\")",
+          "expected_repr": "True",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "cycpattern_check(\"himenss\",\"simen\") => True"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/155": {
+      "task_id": "HumanEval/155",
+      "entry_point": "even_odd_count",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "even_odd_count(-12)",
+          "expected_repr": "(1, 1)",
+          "source_format": "inline_double_arrow",
+          "raw_text": "even_odd_count(-12) ==> (1, 1)"
+        },
+        {
+          "call": "even_odd_count(123)",
+          "expected_repr": "(1, 2)",
+          "source_format": "inline_double_arrow",
+          "raw_text": "even_odd_count(123) ==> (1, 2)"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/156": {
+      "task_id": "HumanEval/156",
+      "entry_point": "int_to_mini_roman",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "int_to_mini_roman(19)",
+          "expected_repr": "'xix'",
+          "source_format": "doctest_eq",
+          "raw_text": ">>> int_to_mini_roman(19) == 'xix'"
+        },
+        {
+          "call": "int_to_mini_roman(152)",
+          "expected_repr": "'clii'",
+          "source_format": "doctest_eq",
+          "raw_text": ">>> int_to_mini_roman(152) == 'clii'"
+        },
+        {
+          "call": "int_to_mini_roman(426)",
+          "expected_repr": "'cdxxvi'",
+          "source_format": "doctest_eq",
+          "raw_text": ">>> int_to_mini_roman(426) == 'cdxxvi'"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/157": {
+      "task_id": "HumanEval/157",
+      "entry_point": "right_angle_triangle",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "right_angle_triangle(3, 4, 5)",
+          "expected_repr": "True",
+          "source_format": "inline_eq",
+          "raw_text": "right_angle_triangle(3, 4, 5) == True"
+        },
+        {
+          "call": "right_angle_triangle(1, 2, 3)",
+          "expected_repr": "False",
+          "source_format": "inline_eq",
+          "raw_text": "right_angle_triangle(1, 2, 3) == False"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/158": {
+      "task_id": "HumanEval/158",
+      "entry_point": "find_max",
+      "num_examples": 2,
+      "examples": [
+        {
+          "call": "find_max([\"name\", \"of\", \"string\"])",
+          "expected_repr": "'string'",
+          "source_format": "inline_eq",
+          "raw_text": "find_max([\"name\", \"of\", \"string\"]) == \"string\""
+        },
+        {
+          "call": "find_max([\"name\", \"enam\", \"game\"])",
+          "expected_repr": "'enam'",
+          "source_format": "inline_eq",
+          "raw_text": "find_max([\"name\", \"enam\", \"game\"]) == \"enam\""
+        }
+      ],
+      "skipped": [
+        {
+          "raw_text": "find_max([\"aaaaaaa\", \"bb\" ,\"cc\"]) == \"\"aaaaaaa\"",
+          "reason": "expected_syntax_error"
+        }
+      ]
+    },
+    "HumanEval/159": {
+      "task_id": "HumanEval/159",
+      "entry_point": "eat",
+      "num_examples": 4,
+      "examples": [
+        {
+          "call": "eat(5, 6, 10)",
+          "expected_repr": "[11, 4]",
+          "source_format": "inline_arrow",
+          "raw_text": "* eat(5, 6, 10) -> [11, 4]"
+        },
+        {
+          "call": "eat(4, 8, 9)",
+          "expected_repr": "[12, 1]",
+          "source_format": "inline_arrow",
+          "raw_text": "* eat(4, 8, 9) -> [12, 1]"
+        },
+        {
+          "call": "eat(1, 10, 10)",
+          "expected_repr": "[11, 0]",
+          "source_format": "inline_arrow",
+          "raw_text": "* eat(1, 10, 10) -> [11, 0]"
+        },
+        {
+          "call": "eat(2, 11, 5)",
+          "expected_repr": "[7, 0]",
+          "source_format": "inline_arrow",
+          "raw_text": "* eat(2, 11, 5) -> [7, 0]"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/160": {
+      "task_id": "HumanEval/160",
+      "entry_point": "do_algebra",
+      "num_examples": 0,
+      "examples": [],
+      "skipped": []
+    },
+    "HumanEval/161": {
+      "task_id": "HumanEval/161",
+      "entry_point": "solve",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "solve(\"1234\")",
+          "expected_repr": "'4321'",
+          "source_format": "inline_single_eq",
+          "raw_text": "solve(\"1234\") = \"4321\""
+        },
+        {
+          "call": "solve(\"ab\")",
+          "expected_repr": "'AB'",
+          "source_format": "inline_single_eq",
+          "raw_text": "solve(\"ab\") = \"AB\""
+        },
+        {
+          "call": "solve(\"#a@C\")",
+          "expected_repr": "'#A@c'",
+          "source_format": "inline_single_eq",
+          "raw_text": "solve(\"#a@C\") = \"#A@c\""
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/162": {
+      "task_id": "HumanEval/162",
+      "entry_point": "string_to_md5",
+      "num_examples": 1,
+      "examples": [
+        {
+          "call": "string_to_md5('Hello world')",
+          "expected_repr": "'3e25960a79dbc69b674cd4ec67a72c62'",
+          "source_format": "doctest_eq",
+          "raw_text": ">>> string_to_md5('Hello world') == '3e25960a79dbc69b674cd4ec67a72c62'"
+        }
+      ],
+      "skipped": []
+    },
+    "HumanEval/163": {
+      "task_id": "HumanEval/163",
+      "entry_point": "generate_integers",
+      "num_examples": 3,
+      "examples": [
+        {
+          "call": "generate_integers(2, 8)",
+          "expected_repr": "[2, 4, 6, 8]",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "generate_integers(2, 8) => [2, 4, 6, 8]"
+        },
+        {
+          "call": "generate_integers(8, 2)",
+          "expected_repr": "[2, 4, 6, 8]",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "generate_integers(8, 2) => [2, 4, 6, 8]"
+        },
+        {
+          "call": "generate_integers(10, 14)",
+          "expected_repr": "[]",
+          "source_format": "inline_fat_arrow",
+          "raw_text": "generate_integers(10, 14) => []"
+        }
+      ],
+      "skipped": []
+    }
+  }
+}
