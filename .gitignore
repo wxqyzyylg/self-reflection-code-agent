@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+data/
+.pytest_cache/
+tmp/
+*.tmp
+*.log
+results/traces/smoke_*/
